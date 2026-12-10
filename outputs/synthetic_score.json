@@ -1,0 +1,43 @@
+{
+  "count": 1,
+  "verdict_accuracy": {
+    "correct": 1,
+    "total": 1,
+    "value": 1.0
+  },
+  "evidence_micro": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "evidence_macro": {
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "verdict_f1_by_class": {
+    "warranted": 1.0
+  },
+  "verdict_macro_f1": 1.0,
+  "confusion": [
+    {
+      "gold": "warranted",
+      "predicted": "warranted",
+      "count": 1
+    }
+  ],
+  "per_instance": [
+    {
+      "instance_id": "demo_01",
+      "gold_verdict": "warranted",
+      "predicted_verdict": "warranted",
+      "verdict_correct": true,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    }
+  ]
+}

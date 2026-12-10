@@ -1,0 +1,44 @@
+{
+  "run_name": "robustness-main",
+  "method": "agent",
+  "input": "data/robustness/inputs.jsonl",
+  "output": "data/robustness/predictions.jsonl",
+  "config": {
+    "model": "gpt-5.6-terra",
+    "temperature": null,
+    "max_tokens": 1200,
+    "baseline_full_paper": true,
+    "top_k": 8,
+    "numeric_boost": 1.0,
+    "enable_self_check": true,
+    "timeout_seconds": 180,
+    "max_retries": 4,
+    "retry_backoff_seconds": 2.0
+  },
+  "requested_model": "gpt-5.6-terra",
+  "instance_ids": [
+    "score_01_rephrase",
+    "score_01_format",
+    "score_02_rephrase",
+    "score_02_format",
+    "score_03_rephrase",
+    "score_03_format",
+    "score_05_rephrase",
+    "score_05_format",
+    "flaw_01_rephrase",
+    "flaw_01_format",
+    "flaw_02_rephrase",
+    "flaw_02_format",
+    "flaw_03_rephrase",
+    "flaw_03_format",
+    "flaw_06_rephrase",
+    "flaw_06_format"
+  ],
+  "usage_total": {
+    "prompt_tokens": 97029,
+    "completion_tokens": 3724,
+    "total_tokens": 100753
+  },
+  "created_at": "2026-12-10T16:59:18.904160+00:00",
+  "recovered_from_complete_instance_logs": true
+}

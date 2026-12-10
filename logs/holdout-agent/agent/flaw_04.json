@@ -1,0 +1,201 @@
+{
+  "instance_id": "flaw_04",
+  "method": "agent",
+  "self_check_enabled": true,
+  "retrieval": [
+    {
+      "rank": 1,
+      "bid": "b037",
+      "score": 36.08968058778208,
+      "bm25_score": 34.08968058778208,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 2,
+      "bid": "b035",
+      "score": 32.75466458809265,
+      "bm25_score": 32.75466458809265,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 3,
+      "bid": "b036",
+      "score": 25.538112353856267,
+      "bm25_score": 25.538112353856267,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 4,
+      "bid": "b067",
+      "score": 19.48187218267233,
+      "bm25_score": 19.48187218267233,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 5,
+      "bid": "b069",
+      "score": 15.51905032677154,
+      "bm25_score": 15.51905032677154,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 6,
+      "bid": "b018",
+      "score": 11.881904183431,
+      "bm25_score": 11.881904183431,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 7,
+      "bid": "b009",
+      "score": 11.118617961959782,
+      "bm25_score": 11.118617961959782,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 8,
+      "bid": "b019",
+      "score": 10.673059515311863,
+      "bm25_score": 10.673059515311863,
+      "numeric_matches": 0
+    }
+  ],
+  "verification_response": {
+    "content": "{\"instance_id\":\"flaw_04\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b037\",\"b035\",\"b036\"],\"issue_tags\":[],\"rationale_short\":\"Table 3 reports for the Combined row an Agreement of 0.8132 and Perfect Agreement of 73%. The table explicitly defines Agreement as Fleiss' κ across 12 prompt templates and Perfect Agreement as the percentage of questions receiving the same correctness judgment under all 12 templates.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2074,
+      "completion_tokens": 106,
+      "total_tokens": 2180,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2071,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 2.904218091000075,
+    "raw_response": {
+      "id": "chatcmpl-EtbNlsC9QJc93GHzT2VO2D9cDD4tM",
+      "object": "chat.completion",
+      "created": 1796920445,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"flaw_04\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b037\",\"b035\",\"b036\"],\"issue_tags\":[],\"rationale_short\":\"Table 3 reports for the Combined row an Agreement of 0.8132 and Perfect Agreement of 73%. The table explicitly defines Agreement as Fleiss' κ across 12 prompt templates and Perfect Agreement as the percentage of questions receiving the same correctness judgment under all 12 templates.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2074,
+        "completion_tokens": 106,
+        "total_tokens": 2180,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2071,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "preliminary_prediction": {
+    "instance_id": "flaw_04",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b037",
+      "b035",
+      "b036"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 3 reports for the Combined row an Agreement of 0.8132 and Perfect Agreement of 73%. The table explicitly defines Agreement as Fleiss' κ across 12 prompt templates and Perfect Agreement as the percentage of questions receiving the same correctness judgment under all 12 templates."
+  },
+  "invalid_preliminary_bids": [],
+  "self_check_response": {
+    "content": "{\"instance_id\":\"flaw_04\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b037\"],\"issue_tags\":[],\"rationale_short\":\"Table 3's Combined row reports Agreement = 0.8132 and Perfect Agreement = 73%. The table explicitly defines Agreement as Fleiss' κ across 12 prompt templates and Perfect Agreement as the percentage of questions with identical correctness judgments across all 12 templates.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2255,
+      "completion_tokens": 97,
+      "total_tokens": 2352,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2252,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.2786054700009117,
+    "raw_response": {
+      "id": "chatcmpl-EtbNoNkgA4m77ftgyO6runoPch3nq",
+      "object": "chat.completion",
+      "created": 1796920448,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"flaw_04\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b037\"],\"issue_tags\":[],\"rationale_short\":\"Table 3's Combined row reports Agreement = 0.8132 and Perfect Agreement = 73%. The table explicitly defines Agreement as Fleiss' κ across 12 prompt templates and Perfect Agreement as the percentage of questions with identical correctness judgments across all 12 templates.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2255,
+        "completion_tokens": 97,
+        "total_tokens": 2352,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2252,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "final_prediction": {
+    "instance_id": "flaw_04",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b037"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 3's Combined row reports Agreement = 0.8132 and Perfect Agreement = 73%. The table explicitly defines Agreement as Fleiss' κ across 12 prompt templates and Perfect Agreement as the percentage of questions with identical correctness judgments across all 12 templates."
+  },
+  "changed_by_self_check": true
+}

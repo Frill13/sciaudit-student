@@ -1,0 +1,133 @@
+{
+  "instance_id": "score_06",
+  "method": "baseline",
+  "baseline_full_paper": true,
+  "supplied_bids": [
+    "b001",
+    "b003",
+    "b005",
+    "b006",
+    "b007",
+    "b008",
+    "b010",
+    "b013",
+    "b014",
+    "b016",
+    "b017",
+    "b018",
+    "b019",
+    "b020",
+    "b022",
+    "b024",
+    "b025",
+    "b028",
+    "b029",
+    "b030",
+    "b031",
+    "b032",
+    "b034",
+    "b036",
+    "b037",
+    "b039",
+    "b040",
+    "b042",
+    "b044",
+    "b045",
+    "b047",
+    "b048",
+    "b049",
+    "b050",
+    "b051",
+    "b053",
+    "b054",
+    "b055",
+    "b056",
+    "b057",
+    "b058",
+    "b060",
+    "b061",
+    "b063",
+    "b065",
+    "b067",
+    "b069",
+    "b072",
+    "b073",
+    "b074",
+    "b076",
+    "b077",
+    "b078",
+    "b080",
+    "b081",
+    "b082",
+    "b084"
+  ],
+  "retrieval": [],
+  "response": {
+    "content": "{\"instance_id\":\"score_06\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b036\",\"b067\"],\"issue_tags\":[],\"rationale_short\":\"The article explicitly reports that in MATH non-greedy inference, Level 1 problems have 85% of predictions identical between different seeds, versus 29.6% consistency for Level 5 problems. The non-greedy task uses five random seeds at temperature 0.7.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 14643,
+      "completion_tokens": 171,
+      "total_tokens": 14814,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14640,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 61,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 4.6222585840005195,
+    "raw_response": {
+      "id": "chatcmpl-EtbLSge3nT7HONv4bDZdukJ4WxYZW",
+      "object": "chat.completion",
+      "created": 1796920302,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"score_06\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b036\",\"b067\"],\"issue_tags\":[],\"rationale_short\":\"The article explicitly reports that in MATH non-greedy inference, Level 1 problems have 85% of predictions identical between different seeds, versus 29.6% consistency for Level 5 problems. The non-greedy task uses five random seeds at temperature 0.7.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 14643,
+        "completion_tokens": 171,
+        "total_tokens": 14814,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14640,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 61,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "prediction": {
+    "instance_id": "score_06",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b036",
+      "b067"
+    ],
+    "issue_tags": [],
+    "rationale_short": "The article explicitly reports that in MATH non-greedy inference, Level 1 problems have 85% of predictions identical between different seeds, versus 29.6% consistency for Level 5 problems. The non-greedy task uses five random seeds at temperature 0.7."
+  }
+}

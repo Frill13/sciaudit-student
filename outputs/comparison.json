@@ -1,0 +1,563 @@
+{
+  "llm": {
+    "raw_vs_final": {
+      "count": 12,
+      "verdict_accuracy": {
+        "correct": 11,
+        "total": 12,
+        "value": 0.9166666666666666
+      },
+      "evidence_micro": {
+        "tp": 19,
+        "fp": 11,
+        "fn": 6,
+        "precision": 0.6333333333333333,
+        "recall": 0.76
+      },
+      "evidence_macro": {
+        "precision": 0.7013888888888888,
+        "recall": 0.7847222222222222
+      },
+      "verdict_f1_by_class": {
+        "contradicted": 0.0,
+        "warranted": 0.9565217391304348
+      },
+      "verdict_macro_f1": 0.4782608695652174,
+      "confusion": [
+        {
+          "gold": "contradicted",
+          "predicted": "warranted",
+          "count": 1
+        },
+        {
+          "gold": "warranted",
+          "predicted": "warranted",
+          "count": 11
+        }
+      ],
+      "per_instance": [
+        {
+          "instance_id": "flaw_01",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 0.3333333333333333,
+          "evidence_recall": 1.0,
+          "tp": 2,
+          "fp": 4,
+          "fn": 0
+        },
+        {
+          "instance_id": "flaw_02",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 0.5,
+          "evidence_recall": 1.0,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        {
+          "instance_id": "flaw_03",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 0.5,
+          "evidence_recall": 0.5,
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        },
+        {
+          "instance_id": "flaw_04",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 0.6666666666666666,
+          "evidence_recall": 1.0,
+          "tp": 2,
+          "fp": 1,
+          "fn": 0
+        },
+        {
+          "instance_id": "flaw_05",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 1.0,
+          "evidence_recall": 0.5,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        {
+          "instance_id": "flaw_06",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 1.0,
+          "evidence_recall": 1.0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "instance_id": "score_01",
+          "gold_verdict": "contradicted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": false,
+          "evidence_precision": 0.6666666666666666,
+          "evidence_recall": 0.6666666666666666,
+          "tp": 2,
+          "fp": 1,
+          "fn": 1
+        },
+        {
+          "instance_id": "score_02",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 1.0,
+          "evidence_recall": 1.0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "instance_id": "score_03",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 1.0,
+          "evidence_recall": 0.5,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        {
+          "instance_id": "score_04",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 0.5,
+          "evidence_recall": 1.0,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        {
+          "instance_id": "score_05",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 0.75,
+          "evidence_recall": 0.75,
+          "tp": 3,
+          "fp": 1,
+          "fn": 1
+        },
+        {
+          "instance_id": "score_06",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 0.5,
+          "evidence_recall": 0.5,
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        }
+      ]
+    },
+    "corrections": {
+      "verdict_changes": 1,
+      "evidence_changes": 1,
+      "rationale_changes": 2,
+      "any_changes": 2,
+      "total": 12,
+      "human_minutes_total": 20.4,
+      "human_minutes_mean": 1.7,
+      "human_minutes_median": 1.4,
+      "per_instance": [
+        {
+          "instance_id": "flaw_01",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": false,
+          "any_change": false,
+          "human_minutes": 2.5
+        },
+        {
+          "instance_id": "flaw_02",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": false,
+          "any_change": false,
+          "human_minutes": 1.4
+        },
+        {
+          "instance_id": "flaw_03",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": false,
+          "any_change": false,
+          "human_minutes": 1.0
+        },
+        {
+          "instance_id": "flaw_04",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": false,
+          "any_change": false,
+          "human_minutes": 1.4
+        },
+        {
+          "instance_id": "flaw_05",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": false,
+          "any_change": false,
+          "human_minutes": 1.3
+        },
+        {
+          "instance_id": "flaw_06",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": false,
+          "any_change": false,
+          "human_minutes": 1.2
+        },
+        {
+          "instance_id": "score_01",
+          "verdict_changed": true,
+          "evidence_changed": true,
+          "rationale_changed": true,
+          "any_change": true,
+          "human_minutes": 3.0
+        },
+        {
+          "instance_id": "score_02",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": false,
+          "any_change": false,
+          "human_minutes": 1.3
+        },
+        {
+          "instance_id": "score_03",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": false,
+          "any_change": false,
+          "human_minutes": 1.7
+        },
+        {
+          "instance_id": "score_04",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": false,
+          "any_change": false,
+          "human_minutes": 1.3
+        },
+        {
+          "instance_id": "score_05",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": true,
+          "any_change": true,
+          "human_minutes": 2.7
+        },
+        {
+          "instance_id": "score_06",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": false,
+          "any_change": false,
+          "human_minutes": 1.6
+        }
+      ]
+    }
+  },
+  "agent": {
+    "raw_vs_final": {
+      "count": 12,
+      "verdict_accuracy": {
+        "correct": 11,
+        "total": 12,
+        "value": 0.9166666666666666
+      },
+      "evidence_micro": {
+        "tp": 17,
+        "fp": 4,
+        "fn": 8,
+        "precision": 0.8095238095238095,
+        "recall": 0.68
+      },
+      "evidence_macro": {
+        "precision": 0.875,
+        "recall": 0.7361111111111112
+      },
+      "verdict_f1_by_class": {
+        "contradicted": 0.0,
+        "warranted": 0.9565217391304348
+      },
+      "verdict_macro_f1": 0.4782608695652174,
+      "confusion": [
+        {
+          "gold": "contradicted",
+          "predicted": "warranted",
+          "count": 1
+        },
+        {
+          "gold": "warranted",
+          "predicted": "warranted",
+          "count": 11
+        }
+      ],
+      "per_instance": [
+        {
+          "instance_id": "flaw_01",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 1.0,
+          "evidence_recall": 1.0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "instance_id": "flaw_02",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 0.3333333333333333,
+          "evidence_recall": 1.0,
+          "tp": 1,
+          "fp": 2,
+          "fn": 0
+        },
+        {
+          "instance_id": "flaw_03",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 1.0,
+          "evidence_recall": 0.5,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        {
+          "instance_id": "flaw_04",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 1.0,
+          "evidence_recall": 0.5,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        {
+          "instance_id": "flaw_05",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 1.0,
+          "evidence_recall": 0.5,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        {
+          "instance_id": "flaw_06",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 1.0,
+          "evidence_recall": 1.0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "instance_id": "score_01",
+          "gold_verdict": "contradicted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": false,
+          "evidence_precision": 1.0,
+          "evidence_recall": 0.3333333333333333,
+          "tp": 1,
+          "fp": 0,
+          "fn": 2
+        },
+        {
+          "instance_id": "score_02",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 1.0,
+          "evidence_recall": 1.0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "instance_id": "score_03",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 1.0,
+          "evidence_recall": 1.0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "instance_id": "score_04",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 1.0,
+          "evidence_recall": 1.0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "instance_id": "score_05",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 0.6666666666666666,
+          "evidence_recall": 0.5,
+          "tp": 2,
+          "fp": 1,
+          "fn": 2
+        },
+        {
+          "instance_id": "score_06",
+          "gold_verdict": "warranted",
+          "predicted_verdict": "warranted",
+          "verdict_correct": true,
+          "evidence_precision": 0.5,
+          "evidence_recall": 0.5,
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        }
+      ]
+    },
+    "corrections": {
+      "verdict_changes": 1,
+      "evidence_changes": 2,
+      "rationale_changes": 3,
+      "any_changes": 3,
+      "total": 12,
+      "human_minutes_total": 14.3,
+      "human_minutes_mean": 1.1916666666666667,
+      "human_minutes_median": 0.95,
+      "per_instance": [
+        {
+          "instance_id": "flaw_01",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": false,
+          "any_change": false,
+          "human_minutes": 1.5
+        },
+        {
+          "instance_id": "flaw_02",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": false,
+          "any_change": false,
+          "human_minutes": 1.1
+        },
+        {
+          "instance_id": "flaw_03",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": false,
+          "any_change": false,
+          "human_minutes": 0.8
+        },
+        {
+          "instance_id": "flaw_04",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": false,
+          "any_change": false,
+          "human_minutes": 0.9
+        },
+        {
+          "instance_id": "flaw_05",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": false,
+          "any_change": false,
+          "human_minutes": 0.8
+        },
+        {
+          "instance_id": "flaw_06",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": false,
+          "any_change": false,
+          "human_minutes": 0.9
+        },
+        {
+          "instance_id": "score_01",
+          "verdict_changed": true,
+          "evidence_changed": true,
+          "rationale_changed": true,
+          "any_change": true,
+          "human_minutes": 2.0
+        },
+        {
+          "instance_id": "score_02",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": false,
+          "any_change": false,
+          "human_minutes": 0.8
+        },
+        {
+          "instance_id": "score_03",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": true,
+          "any_change": true,
+          "human_minutes": 1.8
+        },
+        {
+          "instance_id": "score_04",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": false,
+          "any_change": false,
+          "human_minutes": 0.9
+        },
+        {
+          "instance_id": "score_05",
+          "verdict_changed": false,
+          "evidence_changed": true,
+          "rationale_changed": true,
+          "any_change": true,
+          "human_minutes": 1.8
+        },
+        {
+          "instance_id": "score_06",
+          "verdict_changed": false,
+          "evidence_changed": false,
+          "rationale_changed": false,
+          "any_change": false,
+          "human_minutes": 1.0
+        }
+      ]
+    }
+  },
+  "human_minutes_difference_agent_minus_llm": -6.099999999999998
+}

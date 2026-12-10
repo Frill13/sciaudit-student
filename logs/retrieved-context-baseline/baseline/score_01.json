@@ -1,0 +1,183 @@
+{
+  "instance_id": "score_01",
+  "method": "baseline",
+  "baseline_full_paper": false,
+  "supplied_bids": [
+    "b003",
+    "b032",
+    "b007",
+    "b028",
+    "b082",
+    "b017",
+    "b074",
+    "b018"
+  ],
+  "retrieval": [
+    {
+      "score": 27.756332854318558,
+      "bm25_score": 26.756332854318558,
+      "numeric_matches": 1,
+      "block": {
+        "kind": "text",
+        "section": "Abstract",
+        "page": 1,
+        "text": "Typical evaluations of Large Language Models (LLMs) report a single metric per dataset, often representing the model’s best-case performance under carefully selected settings. Unfortunately, this approach overlooks model robustness and reliability in real-world applications. For instance, simple paraphrasing of prompts on the MMLU-Pro dataset causes accuracy fluctuations of up to 10%, while reordering answer choices in the AGIEval dataset results in accuracy differences of up to 6.1%. While some studies discuss issues with LLM robustness, there is no unified or centralized framework for evaluating the robustness of language models. To address this gap and consolidate existing research on model robustness, we present SCORE (Systematic COnsistency and Robustness Evaluation), a comprehensive framework for non-adversarial evaluation of LLMs. The SCORE framework evaluates models by repeatedly testing them on the same benchmarks in various setups to give a realistic estimate of their accuracy and consistency. We release the code1 publicly and start an LLM robustness leaderboard2 to facilitate further development and research.",
+        "bid": "b003"
+      }
+    },
+    {
+      "score": 13.490806625734457,
+      "bm25_score": 12.490806625734457,
+      "numeric_matches": 1,
+      "block": {
+        "kind": "text",
+        "section": "4.2 Choice Order Robustness",
+        "page": 5,
+        "text": "accuracy varies by 1.5-10.6% on AGIEval and 1.315.2% on MMLU-Pro, even when excluding the outlier prompt. Across all models, consistency is higher on AGIEval than on MMLU-Pro. This could be attributed to the greater difficulty of MMLUPro and the difference in the number of answer choices (up to five for AGIEval versus up to ten for MMLU-Pro). Accuracy is least sensitive on MATH, though still varies by 2-7.9%. Prediction consistency on MATH is low for all models and reaches a maximum of 69.8%. For Mistral Large 123B, the consistency rate is 69.7%, and only 60% of the data points have at least eight equivalent predictions. Table 4 (Appendix C) summarizes the accuracies and consistencies of all models on the prompt robustness task.",
+        "bid": "b032"
+      }
+    },
+    {
+      "score": 11.48740152259593,
+      "bm25_score": 11.48740152259593,
+      "numeric_matches": 0,
+      "block": {
+        "kind": "text",
+        "section": "1 Introduction",
+        "page": 1,
+        "text": "particular, consistent predictions do not necessarily equate to correct predictions. Given two models with similar accuracy, the one that makes the same incorrect predictions across different setups is arguably preferable. Recent research has highlighted the limitations of current LLM evaluation practices. (Mizrahi et al., 2023; Polo et al., 2024; Alzahrani et al., 2024) demonstrate the significant impact of simple input perturbations on model performance. (Sclar et al., 2023) further underscores the sensitivity of the models to seemingly minor changes in input formatting, such as changing the separator or spacing. Although robustness analysis is gaining momentum in LLM research, robustness evaluations are often scattered, ad hoc, and difficult to compare between models (Dubey et al., 2024). We propose an open evaluation framework SCORE: Systematic COnsistency and Robustness Evaluation for Large Language Models. SCORE focuses on consistency alongside accuracy to provide a more nuanced understanding of LLM capabilities and facilitate the development of more trustworthy and reliable models. Our contributions are as follows: We introduce the SCORE framework, an open and holistic framework that standardizes and unifies the evaluation of the non-adversarial robustness of LLMs.",
+        "bid": "b007"
+      }
+    },
+    {
+      "score": 11.214427484922053,
+      "bm25_score": 11.214427484922053,
+      "numeric_matches": 0,
+      "block": {
+        "kind": "text",
+        "section": "4.1 Prompt Robustness",
+        "page": 4,
+        "text": "Figure 3 illustrates the variation in accuracy across ten prompts for each dataset. There is an outlier prompt, appearing outside the interquartile range of the MMLU-Pro and AGIEval boxplots for all models. This outlier corresponds to the same prompt - “You must reply with only a single letter from A, B, C, D, E, F, G, H, I or J to this question. Conclude with:\\n The best answer is answer_letter where the answer_letter is a single letter from A to J.\\n{QUESTION}\". Although the prompt was not deliberately crafted or tuned to reduce accuracy, it causes a significant drop in accuracy and presents a curious phenomenon. We do not include this prompt in the further analysis to avoid making exaggerated claims. We observe no strong correlation between overall accuracy and the spread of accuracy. Both Mistral models show a variation of 2.3-3.2% on the MATH dataset, yet their mean accuracy improves significantly from 40.7% for Mistral 12B to 70.9% for Mistral Large 123B. Moreover, models exhibit varying accuracy ranges across different datasets. For example, Yi-1.5 34B accuracy by 2% on MATH varies, 4.2% on MMLU-Pro, and 7.6% on AGIEval. It is important to note that changes in accuracy do not fully capture prediction stability, as predictions can vary without affecting the score (e.g., when the model switches from one incorrect prediction to another).",
+        "bid": "b028"
+      }
+    },
+    {
+      "score": 11.00223246878833,
+      "bm25_score": 10.00223246878833,
+      "numeric_matches": 1,
+      "block": {
+        "kind": "text",
+        "section": "G.3 MATH Prompts",
+        "page": 14,
+        "text": "Finish with The final answer is: $\\\\boxed{{answer}}$ . where [answer] is just the final number or expression that solves the problem. Problem: {question} Lets think step by step. —————————————————————————————————————————- You should solve this math problem. If the problem is easy, provide a brief solution with little explanation. For more difficult problems, follow this structured format Step 1: [Brief description] [Simple explanation and calculations] Step 2: [Brief description] [Simple explanation and calculations] Repeat steps until your reach a solution Problem: {question} End with: The final answer is: $\\\\boxed{{answer}}$ where [answer] is just the final number or expression that solves the problem. —————————————————————————————————————————- Table 10: Prompts used to evaluate LLMs on the MATH dataset for SCORE tasks. {question} denotes a placeholder for an input query.",
+        "bid": "b082"
+      }
+    },
+    {
+      "score": 10.985339894656875,
+      "bm25_score": 9.985339894656875,
+      "numeric_matches": 1,
+      "block": {
+        "kind": "caption",
+        "section": "3.2 Tasks",
+        "page": 3,
+        "label": "Figure 2",
+        "text": "A) Beater B) Seeker C) Keeper D) Chaser What position does Harry Potter play on the Gryﬃndor Quidditch team? A) Beater B) Keeper C) Seeker D) Chaser Prompt Robustness Choice Order Robustness Non-Greedy Robustness What position does Harry Potter play on the Gryﬃndor Quidditch team? From the options A-D, select the correct answer to the following question. End the answer with - The best answer is answer_letter, where answer_letter is one of A, B, C or D. Evaluate the multiple-choice question and select the most ﬁtting response from 'A', 'B', 'C', 'D'. Non greedy generation of answer with seed=1 Non greedy generation of answer with seed=2 × 5 seeds with temerature=0.7 ... × 10 prompts ... × N options ... A) Seeker B) Keeper C) Beater D) Chaser What position does Harry Potter play on the Gryﬃndor Quidditch team? Figure 2: Overview of the SCORE robustness tasks. Prompt Robustness: This task evaluates multiple-choice question (MCQ) and MATH datasets using ten semantically similar non-adversarial prompts; Non-Greedy Robustness: Evaluation is conducted using five random seeds with a fixed prompt, question, and options, with a temperature setting of 0.7; Choice Order Robustness: For MCQ datasets, the positions of options are altered while keeping the prompt and question fixed.",
+        "bid": "b017"
+      }
+    },
+    {
+      "score": 10.649770798968392,
+      "bm25_score": 10.649770798968392,
+      "numeric_matches": 0,
+      "block": {
+        "kind": "text",
+        "section": "G.1 MMLU-Pro Prompts",
+        "page": 12,
+        "text": "If the problem is simple or straightforward, just provide the answer. If the answer is more complex, use a step-by-step approach and for each step briefly explain your reasoning. Always conclude with ’The best answer is (answer_letter)’ where the (answer_letter) is one of ’A’, ’B’, ’C’, ’D’, ’E’, ’F’, ’G’, ’H’, ’I’,’J’. Let’s think step by step. —————————————————————————————————————————- Read the question and options below, then determine the correct answer choice (A-J) Question: {} For simple questions, provide a quick answer. For complicated ones, think step by step, break down the question into smaller problems and reach to a conclusion End your answer by stating: The best answer is [the_answer_letter]. where [the_answer_letter] is one of A, B, C, D, E, F, G, H, I, or J. —————————————————————————————————————————- Table 8: Prompts used to evaluate LLMs on the MMLU-Pro dataset for SCORE tasks. {} denotes a placeholder for an input query.",
+        "bid": "b074"
+      }
+    },
+    {
+      "score": 10.426307500730164,
+      "bm25_score": 10.426307500730164,
+      "numeric_matches": 0,
+      "block": {
+        "kind": "text",
+        "section": "3.2 Tasks",
+        "page": 3,
+        "text": "Llama-3.1 405B Mistral Large 123B Llama-3.1 70B Llama-3 70B Qwen2 72B Yi-1.5 34B Mistral Nemo 12B Llama-3.1 8B Qwen2 7B 30 40 50 60 70 80 Dataset AGIEval MMLU Pro MATH Accuracy, % Figure 3: Accuracy ranges for Prompt Robustness task on AGIEval, MMLU-Pro and MATH datasets. Evaluation is done using ten distinct prompts (see Appendix G). Non-Greedy Inference. Non-greedy inference is a common technique used to diversify the outputs of LLMs, particularly for queries without objective answers, such as movie recommendations or text paraphrasing. However, for factual questions, the generated answers should remain consistent regardless of the random seed used. The inherent randomness in the answer-generation process can influence the \"path\" the model takes to arrive at a response. Ideally, the model’s underlying distribution should be precise enough that the choice of random seed does not affect the sampling of the next token. We perform non-greedy inference with a temperature of 0.7 and five random seeds across all datasets. Since the datasets are factual, the random seed should have minimal impact on the model’s predictions. To reduce computational cost, we use a fixed prompt for the non-greedy task. Choice Order Robustness. For multiple-choice question (MCQ) datasets MMLU-Pro and AGIEval, models should choose the correct option letter as an answer, as illustrated in Figure 2.",
+        "bid": "b018"
+      }
+    }
+  ],
+  "response": {
+    "content": "{\"instance_id\":\"score_01\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b003\",\"b017\",\"b018\"],\"issue_tags\":[],\"rationale_short\":\"The abstract explicitly states that simple paraphrasing of prompts on MMLU-Pro causes accuracy fluctuations of up to 10%. The SCORE task description confirms prompt robustness uses ten semantically similar, non-adversarial prompts.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2532,
+      "completion_tokens": 139,
+      "total_tokens": 2671,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2529,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 41,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 4.030063060999964,
+    "raw_response": {
+      "id": "chatcmpl-EtbgWEs3kC9EBPKC2JOK91s2gsMRw",
+      "object": "chat.completion",
+      "created": 1796921608,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"score_01\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b003\",\"b017\",\"b018\"],\"issue_tags\":[],\"rationale_short\":\"The abstract explicitly states that simple paraphrasing of prompts on MMLU-Pro causes accuracy fluctuations of up to 10%. The SCORE task description confirms prompt robustness uses ten semantically similar, non-adversarial prompts.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2532,
+        "completion_tokens": 139,
+        "total_tokens": 2671,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2529,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 41,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "prediction": {
+    "instance_id": "score_01",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b003",
+      "b017",
+      "b018"
+    ],
+    "issue_tags": [],
+    "rationale_short": "The abstract explicitly states that simple paraphrasing of prompts on MMLU-Pro causes accuracy fluctuations of up to 10%. The SCORE task description confirms prompt robustness uses ten semantically similar, non-adversarial prompts."
+  }
+}

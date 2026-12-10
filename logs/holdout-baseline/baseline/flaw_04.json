@@ -1,0 +1,130 @@
+{
+  "instance_id": "flaw_04",
+  "method": "baseline",
+  "baseline_full_paper": true,
+  "supplied_bids": [
+    "b001",
+    "b003",
+    "b005",
+    "b006",
+    "b007",
+    "b008",
+    "b009",
+    "b011",
+    "b013",
+    "b015",
+    "b016",
+    "b018",
+    "b019",
+    "b022",
+    "b023",
+    "b025",
+    "b026",
+    "b027",
+    "b028",
+    "b029",
+    "b031",
+    "b032",
+    "b033",
+    "b035",
+    "b036",
+    "b037",
+    "b039",
+    "b041",
+    "b043",
+    "b045",
+    "b046",
+    "b047",
+    "b048",
+    "b049",
+    "b050",
+    "b051",
+    "b053",
+    "b054",
+    "b055",
+    "b056",
+    "b057",
+    "b058",
+    "b059",
+    "b060",
+    "b061",
+    "b063",
+    "b065",
+    "b067",
+    "b068",
+    "b069",
+    "b070",
+    "b071",
+    "b073"
+  ],
+  "retrieval": [],
+  "response": {
+    "content": "{\"instance_id\":\"flaw_04\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b037\",\"b035\",\"b036\"],\"issue_tags\":[],\"rationale_short\":\"Table 3's Combined row reports Fleiss' κ (labeled Agreement) of 0.8132 across 12 prompt templates and 73% perfect agreement. The table defines perfect agreement as all 12 templates receiving the same correctness judgment for a question.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 11753,
+      "completion_tokens": 102,
+      "total_tokens": 11855,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11750,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.683801602999665,
+    "raw_response": {
+      "id": "chatcmpl-EtbNBTwUv3W4wXxBfTGbnMpRCyzts",
+      "object": "chat.completion",
+      "created": 1796920409,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"flaw_04\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b037\",\"b035\",\"b036\"],\"issue_tags\":[],\"rationale_short\":\"Table 3's Combined row reports Fleiss' κ (labeled Agreement) of 0.8132 across 12 prompt templates and 73% perfect agreement. The table defines perfect agreement as all 12 templates receiving the same correctness judgment for a question.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 11753,
+        "completion_tokens": 102,
+        "total_tokens": 11855,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11750,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "prediction": {
+    "instance_id": "flaw_04",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b037",
+      "b035",
+      "b036"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 3's Combined row reports Fleiss' κ (labeled Agreement) of 0.8132 across 12 prompt templates and 73% perfect agreement. The table defines perfect agreement as all 12 templates receiving the same correctness judgment for a question."
+  }
+}

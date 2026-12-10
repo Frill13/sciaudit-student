@@ -1,0 +1,33 @@
+{
+  "run_name": "holdout-baseline",
+  "method": "baseline",
+  "input": "data/submission/inputs.jsonl",
+  "output": "outputs/holdout_llm_raw.jsonl",
+  "config": {
+    "model": "gpt-5.6-terra",
+    "temperature": null,
+    "max_tokens": 1200,
+    "baseline_full_paper": true,
+    "top_k": 8,
+    "numeric_boost": 1.0,
+    "enable_self_check": true,
+    "timeout_seconds": 180,
+    "max_retries": 4,
+    "retry_backoff_seconds": 2.0
+  },
+  "requested_model": "gpt-5.6-terra",
+  "instance_ids": [
+    "flaw_01",
+    "flaw_02",
+    "flaw_03",
+    "flaw_04",
+    "flaw_05",
+    "flaw_06"
+  ],
+  "usage_total": {
+    "prompt_tokens": 70565,
+    "completion_tokens": 644,
+    "total_tokens": 71209
+  },
+  "created_at": "2026-12-10T16:33:42.870482+00:00"
+}

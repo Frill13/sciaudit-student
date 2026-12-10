@@ -1,0 +1,12 @@
+{
+  "model": "gpt-5.6-terra",
+  "temperature": null,
+  "max_tokens": 1200,
+  "baseline_full_paper": true,
+  "top_k": 8,
+  "numeric_boost": 1.0,
+  "enable_self_check": false,
+  "timeout_seconds": 180,
+  "max_retries": 4,
+  "retry_backoff_seconds": 2.0
+}

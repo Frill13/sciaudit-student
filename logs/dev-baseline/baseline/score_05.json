@@ -1,0 +1,135 @@
+{
+  "instance_id": "score_05",
+  "method": "baseline",
+  "baseline_full_paper": true,
+  "supplied_bids": [
+    "b001",
+    "b003",
+    "b005",
+    "b006",
+    "b007",
+    "b008",
+    "b010",
+    "b013",
+    "b014",
+    "b016",
+    "b017",
+    "b018",
+    "b019",
+    "b020",
+    "b022",
+    "b024",
+    "b025",
+    "b028",
+    "b029",
+    "b030",
+    "b031",
+    "b032",
+    "b034",
+    "b036",
+    "b037",
+    "b039",
+    "b040",
+    "b042",
+    "b044",
+    "b045",
+    "b047",
+    "b048",
+    "b049",
+    "b050",
+    "b051",
+    "b053",
+    "b054",
+    "b055",
+    "b056",
+    "b057",
+    "b058",
+    "b060",
+    "b061",
+    "b063",
+    "b065",
+    "b067",
+    "b069",
+    "b072",
+    "b073",
+    "b074",
+    "b076",
+    "b077",
+    "b078",
+    "b080",
+    "b081",
+    "b082",
+    "b084"
+  ],
+  "retrieval": [],
+  "response": {
+    "content": "{\"instance_id\":\"score_05\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b036\",\"b067\",\"b018\",\"b024\"],\"issue_tags\":[],\"rationale_short\":\"The article explicitly states that, in non-greedy inference on MMLU-Pro, Llama-3.1 405B has the highest pairwise consistency rate of 83.3%, while only 73.4% of predictions are identical across all five seeds. Table 6 confirms the 83.3% CR; the task uses five seeds at temperature 0.7.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 14658,
+      "completion_tokens": 131,
+      "total_tokens": 14789,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14655,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.737385628000993,
+    "raw_response": {
+      "id": "chatcmpl-EtbLOTPoX3cY78lEGOhjQmeYnLLb9",
+      "object": "chat.completion",
+      "created": 1796920298,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"score_05\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b036\",\"b067\",\"b018\",\"b024\"],\"issue_tags\":[],\"rationale_short\":\"The article explicitly states that, in non-greedy inference on MMLU-Pro, Llama-3.1 405B has the highest pairwise consistency rate of 83.3%, while only 73.4% of predictions are identical across all five seeds. Table 6 confirms the 83.3% CR; the task uses five seeds at temperature 0.7.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 14658,
+        "completion_tokens": 131,
+        "total_tokens": 14789,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14655,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "prediction": {
+    "instance_id": "score_05",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b036",
+      "b067",
+      "b018",
+      "b024"
+    ],
+    "issue_tags": [],
+    "rationale_short": "The article explicitly states that, in non-greedy inference on MMLU-Pro, Llama-3.1 405B has the highest pairwise consistency rate of 83.3%, while only 73.4% of predictions are identical across all five seeds. Table 6 confirms the 83.3% CR; the task uses five seeds at temperature 0.7."
+  }
+}

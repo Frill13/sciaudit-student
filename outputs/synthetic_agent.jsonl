@@ -1,0 +1,1 @@
+{"instance_id": "demo_01", "verdict": "warranted", "confidence": 0.99, "predicted_eids": ["b004", "b003"], "issue_tags": [], "rationale_short": "Results text and Table 1 both explicitly report Method Z achieving 82.0% accuracy on Dataset A; the table specifies this is test accuracy."}

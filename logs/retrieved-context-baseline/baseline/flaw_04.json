@@ -1,0 +1,182 @@
+{
+  "instance_id": "flaw_04",
+  "method": "baseline",
+  "baseline_full_paper": false,
+  "supplied_bids": [
+    "b037",
+    "b035",
+    "b036",
+    "b067",
+    "b069",
+    "b018",
+    "b009",
+    "b019"
+  ],
+  "retrieval": [
+    {
+      "score": 36.08968058778208,
+      "bm25_score": 34.08968058778208,
+      "numeric_matches": 2,
+      "block": {
+        "kind": "table",
+        "section": "4 LLM-as-a-Judge Evaluation Aligns with Human Annotations",
+        "page": 5,
+        "label": "Table 3",
+        "text": "Dataset Agreement Perfect Agreement Arc-Challenge 0.7654 86% OpenbookQA 0.7250 80% GPQA-Diamond 0.6708 52% NarrativeQA 0.7258 66% MATH 0.7859 68% SimpleQA 0.7881 88% Combined 0.8132 73% Table 3: Correctness of answers shows minimal variation across prompt templates, based on human annotations. “Agreement” is measured by Fleiss’ κ (Fleiss, 1971) across 12 prompt templates (higher is better). “Perfect Agreement” is defined as cases where all 12 prompt templates yield the same correctness judgment for a given question. We report the percentage of questions with perfect agreement.",
+        "bid": "b037"
+      }
+    },
+    {
+      "score": 32.75466458809265,
+      "bm25_score": 32.75466458809265,
+      "numeric_matches": 0,
+      "block": {
+        "kind": "text",
+        "section": "4 LLM-as-a-Judge Evaluation Aligns with Human Annotations",
+        "page": 5,
+        "text": "To assess the reliability of LLM-judges, we compare them against human annotations. We recruit human annotators to manually evaluate answer correctness. For each dataset, we randomly sample 50 questions and collect answers from one model under all 12 prompt templates, yielding 600 answers per dataset-model pair. For ARC-Challenge, OpenbookQA, and GPQA Diamond, we evaluate Gemma-2; for NarrativeQA, MATH, and SimpleQA, we evaluate GPT-4.1-mini. We also report results on the combined set of all six subsets. Human annotators evaluate whether each answer matches the corresponding ground truth. Their judgments are highly consistent, and majority voting is used to resolve the few cases of disagreement. Moreover, the majority-voted outcomes closely align with the LLM-judge results, underscoring the reliability of LLM-as-a-Judge evaluation. More details and the original human annotation instructions can be found in Appendix D. From the results, we draw two key observations. Observation 1 Human-annotated results show consistently high agreement on the answer correctness (Table 3), with a high Fleiss’ κ over 0.6 (Fleiss, 1971). This provides strong evidence that the answer correctness does not vary substantially across different prompt templates. Observation 2 The rate of perfect agreement is also notably high (Table 3).",
+        "bid": "b035"
+      }
+    },
+    {
+      "score": 25.538112353856267,
+      "bm25_score": 25.538112353856267,
+      "numeric_matches": 0,
+      "block": {
+        "kind": "text",
+        "section": "4 LLM-as-a-Judge Evaluation Aligns with Human Annotations",
+        "page": 5,
+        "text": "We define perfect agreement as cases where the answer correctness is identical across all prompt templates for a given question. This further reinforces our conclusion that prompt templates have minimal impact on the answer correctness.",
+        "bid": "b036"
+      }
+    },
+    {
+      "score": 19.48187218267233,
+      "bm25_score": 19.48187218267233,
+      "numeric_matches": 0,
+      "block": {
+        "kind": "text",
+        "section": "D Human Annotation Details",
+        "page": 10,
+        "text": "We recruit three undergraduate students from UCSB with no prior exposure to this study. The undergraduate students are Asian or Asian American, and all of them are fluent in English. In total, we collected 6 × 50 × 12 × 3 = 10, 800 human annotations across different datasets and models. Each annotator spends approximately six hours on the task and receives a $75 Amazon gift card, which is the maximum compensation permitted by the department. The annotators are informed that their work will be included in a research paper, but the topic of the paper is not disclosed in order to minimize potential bias. Inter-annotator agreement is high (Table 4), indicating the overall quality and consistency of human annotations. In the few cases of disagreement, we apply majority voting to determine the final label. Furthermore, human annotations (after majority voting) exhibit strong agreement with the LLM-judge (Table 4). This demonstrates that the LLM-judge provides reliable correctness judgments when comparing model answers against ground truth across diverse prompt templates. The human annotation instructions we use are shown below (from “Hi” to “[GOOGLE SHEETS LINK]”). Hi [NAME], I have shared a Google spreadsheet with you. Your task would be comparing the model’s answer (“pred” column) with the ground truth (“gt” column), given the question (“question” column).",
+        "bid": "b067"
+      }
+    },
+    {
+      "score": 15.51905032677154,
+      "bm25_score": 15.51905032677154,
+      "numeric_matches": 0,
+      "block": {
+        "kind": "table",
+        "section": "D Human Annotation Details",
+        "page": 11,
+        "label": "Table 4",
+        "text": "Dataset Human-Human Human-LLM Arc-Challenge 0.9856 0.9785 OpenbookQA 0.9919 1.0000 GPQA-Diamond 0.9083 0.9778 NarrativeQA 0.6870 0.6699 MATH 0.8943 0.8563 SimpleQA 0.7812 0.9849 Combined 0.9010 0.9247 Table 4: Human annotation results show strong consistency across annotators. After majority voting, they also align closely with LLM-as-a-Judge evaluations. We report Fleiss’ κ (Fleiss, 1971) for agreement among three human annotators (Human–Human) and Cohen’s κ (Cohen, 1960) for agreement between majority-voted human annotations and LLM-as-a-Judge results (Human–LLM).",
+        "bid": "b069"
+      }
+    },
+    {
+      "score": 11.881904183431,
+      "bm25_score": 11.881904183431,
+      "numeric_matches": 0,
+      "block": {
+        "kind": "text",
+        "section": "2.3 Prompt Sensitivity Measurement",
+        "page": 3,
+        "text": "We measure sensitivity with two metrics: performance variation and ranking consistency. Performance Variation. For each model and dataset, we compute the accuracy under every prompt template and report the standard deviation across all prompt variants. Let P = {p1, p2, . . . , pn} denote the set of prompt templates for a given benchmark D, and let f be the model under evaluation. The performance of model f under prompt pi is denoted by Api f,D. The prompt sensitivity of model f on dataset D is then quantified as: stdf = StdDev \u0010n Api f,D on i=1 \u0011 . A lower standard deviation indicates that the model’s performance is stable across different prompt templates. Ranking Consistency. Beyond absolute performance, we also measure how model rankings vary across prompt templates. Given a set of K models, we rank them based on their performance under each prompt and compute pairwise Spearman’s rank correlation between all prompt pairs (Spearman, 1904). Given two templates pi and pj, and the corresponding performance vectors {Api fk,D}K k=1 and {A pj fk,D}K k=1, we calculate Spearman’s rank correlation coefficient ρij = 1 − 6 PK k=1 d2 k K(K2−1) , where dk is the difference in rankings of the k-th model under prompts pi and pj, and K is the number of models. The rank correlation coefficient, ρ, ranges from −1 to 1, with higher values indicating stronger agreement in ranking consistency.",
+        "bid": "b018"
+      }
+    },
+    {
+      "score": 11.118617961959782,
+      "bm25_score": 11.118617961959782,
+      "numeric_matches": 0,
+      "block": {
+        "kind": "text",
+        "section": "1 Introduction",
+        "page": 2,
+        "text": "Furthermore, the Spearman rank correlation measuring model performance rankings across the four open-source models remarkedly improves from 0.31 under heuristic evaluation to 0.92 with LLM-as-a-Judge. These findings suggest that previously reported prompt sensitivity may be significantly overstated due to the limita1 This is an example from NarrativeQA. Heuristic method uses word-level F1; “Incorrect” is shown here for illustration purposes, indicating a lower score than a correct answer. tions of heuristic evaluation. When evaluated with LLM-as-a-Judge, models show far more consistent performance and stable rankings across prompts. Notably, we have conducted a comprehensive human study to verify the reliability of LLM-judges. The high consistency between LLM-judges and human annotators strongly indicates that prompt sensitivity is largely an artifact of the evaluation method rather than an inherent flaw in LLMs.",
+        "bid": "b009"
+      }
+    },
+    {
+      "score": 10.673059515311863,
+      "bm25_score": 10.673059515311863,
+      "numeric_matches": 0,
+      "block": {
+        "kind": "text",
+        "section": "2.3 Prompt Sensitivity Measurement",
+        "page": 3,
+        "text": "To measure overall ranking consistency, we compute the mean Spearman’s rank correlation coefficient, denoted as ρ̄, across all pairs of prompt templates. This mean score ρ̄ serves as a comprehensive metric for evaluating the stability of model rankings under prompt variation. A higher ρ̄ suggests that evaluations are more robust and less dependent on the specific prompt phrasing.",
+        "bid": "b019"
+      }
+    }
+  ],
+  "response": {
+    "content": "{\"instance_id\":\"flaw_04\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b037\"],\"issue_tags\":[],\"rationale_short\":\"Table 3's Combined row reports Agreement = 0.8132 and Perfect Agreement = 73%. The table explicitly defines Agreement as Fleiss' kappa across 12 prompt templates and Perfect Agreement as the percentage of questions whose correctness judgment is identical under all 12 templates.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2053,
+      "completion_tokens": 99,
+      "total_tokens": 2152,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2050,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 5.186152115000368,
+    "raw_response": {
+      "id": "chatcmpl-Etbh5kDgtwRCglVXMrVtjtFH58apD",
+      "object": "chat.completion",
+      "created": 1796921643,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"flaw_04\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b037\"],\"issue_tags\":[],\"rationale_short\":\"Table 3's Combined row reports Agreement = 0.8132 and Perfect Agreement = 73%. The table explicitly defines Agreement as Fleiss' kappa across 12 prompt templates and Perfect Agreement as the percentage of questions whose correctness judgment is identical under all 12 templates.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2053,
+        "completion_tokens": 99,
+        "total_tokens": 2152,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2050,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "prediction": {
+    "instance_id": "flaw_04",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b037"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 3's Combined row reports Agreement = 0.8132 and Perfect Agreement = 73%. The table explicitly defines Agreement as Fleiss' kappa across 12 prompt templates and Perfect Agreement as the percentage of questions whose correctness judgment is identical under all 12 templates."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "run_name": "dev-agent",
+  "method": "agent",
+  "input": "data/submission/inputs.jsonl",
+  "output": "outputs/dev_agent_raw.jsonl",
+  "config": {
+    "model": "gpt-5.6-terra",
+    "temperature": null,
+    "max_tokens": 1200,
+    "baseline_full_paper": true,
+    "top_k": 8,
+    "numeric_boost": 1.0,
+    "enable_self_check": true,
+    "timeout_seconds": 180,
+    "max_retries": 4,
+    "retry_backoff_seconds": 2.0
+  },
+  "requested_model": "gpt-5.6-terra",
+  "instance_ids": [
+    "score_01",
+    "score_02",
+    "score_03",
+    "score_04",
+    "score_05",
+    "score_06"
+  ],
+  "usage_total": {
+    "prompt_tokens": 45164,
+    "completion_tokens": 1420,
+    "total_tokens": 46584
+  },
+  "created_at": "2026-12-10T16:32:29.239855+00:00"
+}

@@ -1,0 +1,203 @@
+{
+  "instance_id": "flaw_02_format",
+  "method": "agent",
+  "self_check_enabled": true,
+  "retrieval": [
+    {
+      "rank": 1,
+      "bid": "b023",
+      "score": 38.70591006959064,
+      "bm25_score": 36.70591006959064,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 2,
+      "bid": "b028",
+      "score": 31.42448812474891,
+      "bm25_score": 31.42448812474891,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 3,
+      "bid": "b009",
+      "score": 28.954238449086105,
+      "bm25_score": 28.954238449086105,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 4,
+      "bid": "b025",
+      "score": 26.026280595870833,
+      "bm25_score": 26.026280595870833,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 5,
+      "bid": "b018",
+      "score": 25.170253605387924,
+      "bm25_score": 25.170253605387924,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 6,
+      "bid": "b008",
+      "score": 22.545154422128462,
+      "bm25_score": 22.545154422128462,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 7,
+      "bid": "b019",
+      "score": 20.819656729339577,
+      "bm25_score": 20.819656729339577,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 8,
+      "bid": "b029",
+      "score": 19.585261795882904,
+      "bm25_score": 19.585261795882904,
+      "numeric_matches": 0
+    }
+  ],
+  "verification_response": {
+    "content": "{\"instance_id\":\"flaw_02_format\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b023\",\"b028\",\"b019\"],\"issue_tags\":[],\"rationale_short\":\"Table 1 reports ARC-Challenge heuristic mean Spearman correlation 0.3036 and LLM-as-a-Judge 0.9546, with parenthesized 0.9187 explicitly restricted to the same four open-source models used for heuristic evaluation. The text confirms the rounded 0.30-to-0.92 comparison among open-source models.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2163,
+      "completion_tokens": 123,
+      "total_tokens": 2286,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2160,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 4.213468201000069,
+    "raw_response": {
+      "id": "chatcmpl-Etbl8p3yNOtl1Hz2plABPyaRsHVPt",
+      "object": "chat.completion",
+      "created": 1796921894,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"flaw_02_format\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b023\",\"b028\",\"b019\"],\"issue_tags\":[],\"rationale_short\":\"Table 1 reports ARC-Challenge heuristic mean Spearman correlation 0.3036 and LLM-as-a-Judge 0.9546, with parenthesized 0.9187 explicitly restricted to the same four open-source models used for heuristic evaluation. The text confirms the rounded 0.30-to-0.92 comparison among open-source models.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2163,
+        "completion_tokens": 123,
+        "total_tokens": 2286,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2160,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "preliminary_prediction": {
+    "instance_id": "flaw_02_format",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b023",
+      "b028",
+      "b019"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 1 reports ARC-Challenge heuristic mean Spearman correlation 0.3036 and LLM-as-a-Judge 0.9546, with parenthesized 0.9187 explicitly restricted to the same four open-source models used for heuristic evaluation. The text confirms the rounded 0.30-to-0.92 comparison among open-source models."
+  },
+  "invalid_preliminary_bids": [],
+  "self_check_response": {
+    "content": "{\"instance_id\":\"flaw_02_format\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b023\",\"b028\",\"b019\"],\"issue_tags\":[],\"rationale_short\":\"Table 1 gives ARC-Challenge mean Spearman correlation 0.3036 under heuristic evaluation and 0.9546 under LLM-as-a-Judge, with the parenthesized 0.9187 explicitly being the LLM-as-a-Judge result restricted to the same four open-source models used for heuristic evaluation. The text independently describes the same 0.30-to-0.92 comparison among open-source models.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2360,
+      "completion_tokens": 137,
+      "total_tokens": 2497,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2357,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.2653510050004115,
+    "raw_response": {
+      "id": "chatcmpl-EtblBDQmwhXiIVuI6QvO5sfXUerjN",
+      "object": "chat.completion",
+      "created": 1796921897,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"flaw_02_format\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b023\",\"b028\",\"b019\"],\"issue_tags\":[],\"rationale_short\":\"Table 1 gives ARC-Challenge mean Spearman correlation 0.3036 under heuristic evaluation and 0.9546 under LLM-as-a-Judge, with the parenthesized 0.9187 explicitly being the LLM-as-a-Judge result restricted to the same four open-source models used for heuristic evaluation. The text independently describes the same 0.30-to-0.92 comparison among open-source models.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2360,
+        "completion_tokens": 137,
+        "total_tokens": 2497,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2357,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "final_prediction": {
+    "instance_id": "flaw_02_format",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b023",
+      "b028",
+      "b019"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 1 gives ARC-Challenge mean Spearman correlation 0.3036 under heuristic evaluation and 0.9546 under LLM-as-a-Judge, with the parenthesized 0.9187 explicitly being the LLM-as-a-Judge result restricted to the same four open-source models used for heuristic evaluation. The text independently describes the same 0.30-to-0.92 comparison among open-source models."
+  },
+  "changed_by_self_check": true
+}

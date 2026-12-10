@@ -1,0 +1,182 @@
+{
+  "instance_id": "flaw_02",
+  "method": "baseline",
+  "baseline_full_paper": false,
+  "supplied_bids": [
+    "b023",
+    "b028",
+    "b009",
+    "b025",
+    "b018",
+    "b008",
+    "b019",
+    "b029"
+  ],
+  "retrieval": [
+    {
+      "score": 38.70591006959064,
+      "bm25_score": 36.70591006959064,
+      "numeric_matches": 2,
+      "block": {
+        "kind": "table",
+        "section": "2.3 Prompt Sensitivity Measurement",
+        "page": 3,
+        "label": "Table 1",
+        "text": "Dataset ρ̄Heuristic ρ̄LLM ARC-Challenge* 0.3036 0.9546 (0.9187) OpenbookQA* 0.4212 0.9386 (0.7360) GPQA Diamond* 0.1542 0.8960 (0.5048) NarrativeQA† 0.5927 0.8662 MATH 0.9593 0.9647 SimpleQA – 0.8121 Table 1: Average Spearman rank correlation (ρ̄) across prompt templates using heuristic vs. LLM-as-a-Judge. Results use all 7 models unless noted: * heuristic uses only 4 open-source models (parentheses show LLM-asa-Judge restricted to the same 4 models); † NarrativeQA uses LLaMA-3.1 and 3 proprietary models due to context limits; “–” indicates heuristic not applicable.",
+        "bid": "b023"
+      }
+    },
+    {
+      "score": 31.42448812474891,
+      "bm25_score": 31.42448812474891,
+      "numeric_matches": 0,
+      "block": {
+        "kind": "text",
+        "section": "3.2 Heuristic Evaluation Exaggerates Prompt Sensitivity of LLMs",
+        "page": 4,
+        "text": "Qwen-2 show much higher standard deviations under heuristics. For instance, Gemma-2.0 yields a deviation of 0.28, versus just 0.005 with LLM-asa-Judge. Its accuracy range spans 0.25–0.90 under heuristics, compared to only 0.17 with LLM-asa-Judge. Additionally, mean accuracy improves under LLM-as-a-Judge, suggesting heuristic methods often miss valid answers due to overly rigid extraction rules. Beyond variance in accuracy, we also assess ranking consistency across prompts (Section 2.3). On ARC-Challenge, the average Spearman rank correlation across prompts among open-source models increases from 0.30 (heuristics) to 0.92 (LLM-as-a-Judge), and further to 0.95 when proprietary models are included. On NarrativeQA, the correlation rises from 0.40 (heuristics) to 0.87 (LLM-as-a-Judge). These findings suggest that prompt sensitivity observed in prior work is largely an artifact of heuristic evaluation, not an inherent flaw of LLMs. Well-designed heuristic methods show low prompt sensitivity similar to LLM-as-a-Judge. For MATH (Hendrycks et al., 2021b), the heuristic approach incorporates symbolic simplification, expression normalization, and equivalence checking using tools such as sympy. Under these conditions, we observe prompt sensitivity results that are comparable to those obtained via LLM-as-a-Judge evaluation, with similarly low accuracy variance and high ranking consistency.",
+        "bid": "b028"
+      }
+    },
+    {
+      "score": 28.954238449086105,
+      "bm25_score": 28.954238449086105,
+      "numeric_matches": 0,
+      "block": {
+        "kind": "text",
+        "section": "1 Introduction",
+        "page": 2,
+        "text": "Furthermore, the Spearman rank correlation measuring model performance rankings across the four open-source models remarkedly improves from 0.31 under heuristic evaluation to 0.92 with LLM-as-a-Judge. These findings suggest that previously reported prompt sensitivity may be significantly overstated due to the limita1 This is an example from NarrativeQA. Heuristic method uses word-level F1; “Incorrect” is shown here for illustration purposes, indicating a lower score than a correct answer. tions of heuristic evaluation. When evaluated with LLM-as-a-Judge, models show far more consistent performance and stable rankings across prompts. Notably, we have conducted a comprehensive human study to verify the reliability of LLM-judges. The high consistency between LLM-judges and human annotators strongly indicates that prompt sensitivity is largely an artifact of the evaluation method rather than an inherent flaw in LLMs.",
+        "bid": "b009"
+      }
+    },
+    {
+      "score": 26.026280595870833,
+      "bm25_score": 26.026280595870833,
+      "numeric_matches": 0,
+      "block": {
+        "kind": "text",
+        "section": "3.2 Heuristic Evaluation Exaggerates Prompt Sensitivity of LLMs",
+        "page": 3,
+        "text": "When comparing the performance of the model under heuristic evaluation and LLM-as-a-Judge, we find that the heuristic methods exhibit significantly greater sensitivity to prompt variation (Figure 2). On ARC-Challenge, all open-source models except",
+        "bid": "b025"
+      }
+    },
+    {
+      "score": 25.170253605387924,
+      "bm25_score": 25.170253605387924,
+      "numeric_matches": 0,
+      "block": {
+        "kind": "text",
+        "section": "2.3 Prompt Sensitivity Measurement",
+        "page": 3,
+        "text": "We measure sensitivity with two metrics: performance variation and ranking consistency. Performance Variation. For each model and dataset, we compute the accuracy under every prompt template and report the standard deviation across all prompt variants. Let P = {p1, p2, . . . , pn} denote the set of prompt templates for a given benchmark D, and let f be the model under evaluation. The performance of model f under prompt pi is denoted by Api f,D. The prompt sensitivity of model f on dataset D is then quantified as: stdf = StdDev \u0010n Api f,D on i=1 \u0011 . A lower standard deviation indicates that the model’s performance is stable across different prompt templates. Ranking Consistency. Beyond absolute performance, we also measure how model rankings vary across prompt templates. Given a set of K models, we rank them based on their performance under each prompt and compute pairwise Spearman’s rank correlation between all prompt pairs (Spearman, 1904). Given two templates pi and pj, and the corresponding performance vectors {Api fk,D}K k=1 and {A pj fk,D}K k=1, we calculate Spearman’s rank correlation coefficient ρij = 1 − 6 PK k=1 d2 k K(K2−1) , where dk is the difference in rankings of the k-th model under prompts pi and pj, and K is the number of models. The rank correlation coefficient, ρ, ranges from −1 to 1, with higher values indicating stronger agreement in ranking consistency.",
+        "bid": "b018"
+      }
+    },
+    {
+      "score": 22.545154422128462,
+      "bm25_score": 22.545154422128462,
+      "numeric_matches": 0,
+      "block": {
+        "kind": "text",
+        "section": "1 Introduction",
+        "page": 2,
+        "text": "mates of prompt sensitivity (Figure 1). To rigorously assess whether LLMs truly suffer from prompt sensitivity, we revisit this issue using a more robust evaluation strategy: LLMs as judges. Now widely adopted in recent benchmarks (Wei et al., 2024; Zheng et al., 2023), this approach shifts evaluation from rigid pattern-matching to semantic assessment, enabling a more reliable examination of prompt sensitivity. Compared to heuristics, LLM judges can better handle various output formats, paraphrasing, and ambiguous cases, making them more aligned with human evaluation (Liu et al., 2023; Kocmi and Federmann, 2023; Zheng et al., 2023; Wang et al., 2023). Using both heuristic methods and LLM-asa-Judge, we conduct a comprehensive evaluation of four open-source and three closed-source LLMs across 12 prompt templates (without cherrypicking) and six diverse benchmarks, including both multiple-choice and open-ended generation tasks. We discover that heuristic evaluation methods often exaggerate the prompt sensitivity of LLMs. For instance, on ARC-Challenge, the performance of Gemma-2.0 varies widely across prompts, with accuracy ranging from 0.25 to 0.90 and a high standard deviation of 0.28. In contrast, when evaluated using LLM-as-a-Judge, its accuracy varies by only 0.17 across the same set of prompt templates, with a much lower standard deviation of just 0.005.",
+        "bid": "b008"
+      }
+    },
+    {
+      "score": 20.819656729339577,
+      "bm25_score": 20.819656729339577,
+      "numeric_matches": 0,
+      "block": {
+        "kind": "text",
+        "section": "2.3 Prompt Sensitivity Measurement",
+        "page": 3,
+        "text": "To measure overall ranking consistency, we compute the mean Spearman’s rank correlation coefficient, denoted as ρ̄, across all pairs of prompt templates. This mean score ρ̄ serves as a comprehensive metric for evaluating the stability of model rankings under prompt variation. A higher ρ̄ suggests that evaluations are more robust and less dependent on the specific prompt phrasing.",
+        "bid": "b019"
+      }
+    },
+    {
+      "score": 19.585261795882904,
+      "bm25_score": 19.585261795882904,
+      "numeric_matches": 0,
+      "block": {
+        "kind": "text",
+        "section": "3.2 Heuristic Evaluation Exaggerates Prompt Sensitivity of LLMs",
+        "page": 4,
+        "text": "These results indicate that, with sufficient domain-specific prompt engineering, heuristic methods can provide stable evaluations. This further supports the conclusion that modern LLMs exhibit less prompt-induced variance than previously reported. Newly proposed benchmarks exhibit low prompt sensitivity. We extend the evaluation to SimpleQA (Wei et al., 2024), a newly proposed benchmark for factual and commonsense reasoning. As no official heuristic evaluation is available, we use LLM-as-a-Judge by default. Applying our prompt sensitivity analysis, we observe a low standard deviation and a high Spearman rank correlation of 0.8121 across 12 prompt templates. These results indicate that model performance remains stable across different prompt variations.",
+        "bid": "b029"
+      }
+    }
+  ],
+  "response": {
+    "content": "{\"instance_id\":\"flaw_02\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b023\",\"b028\"],\"issue_tags\":[],\"rationale_short\":\"Table 1 reports ARC-Challenge heuristic mean Spearman correlation of 0.3036 using four open-source models, and the parenthesized LLM-as-a-Judge value restricted to those same four models is 0.9187. The text independently summarizes this as 0.30 to 0.92 among open-source models.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2141,
+      "completion_tokens": 115,
+      "total_tokens": 2256,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2138,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.8075478599985217,
+    "raw_response": {
+      "id": "chatcmpl-EtbgwnzHeJ2AzWuWoCEMPYuulZNN3",
+      "object": "chat.completion",
+      "created": 1796921634,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"flaw_02\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b023\",\"b028\"],\"issue_tags\":[],\"rationale_short\":\"Table 1 reports ARC-Challenge heuristic mean Spearman correlation of 0.3036 using four open-source models, and the parenthesized LLM-as-a-Judge value restricted to those same four models is 0.9187. The text independently summarizes this as 0.30 to 0.92 among open-source models.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2141,
+        "completion_tokens": 115,
+        "total_tokens": 2256,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2138,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "prediction": {
+    "instance_id": "flaw_02",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b023",
+      "b028"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 1 reports ARC-Challenge heuristic mean Spearman correlation of 0.3036 using four open-source models, and the parenthesized LLM-as-a-Judge value restricted to those same four models is 0.9187. The text independently summarizes this as 0.30 to 0.92 among open-source models."
+  }
+}

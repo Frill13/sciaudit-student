@@ -1,0 +1,203 @@
+{
+  "instance_id": "flaw_02_format",
+  "method": "agent",
+  "self_check_enabled": true,
+  "retrieval": [
+    {
+      "rank": 1,
+      "bid": "b023",
+      "score": 38.70591006959064,
+      "bm25_score": 36.70591006959064,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 2,
+      "bid": "b028",
+      "score": 31.42448812474891,
+      "bm25_score": 31.42448812474891,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 3,
+      "bid": "b009",
+      "score": 28.954238449086105,
+      "bm25_score": 28.954238449086105,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 4,
+      "bid": "b025",
+      "score": 26.026280595870833,
+      "bm25_score": 26.026280595870833,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 5,
+      "bid": "b018",
+      "score": 25.170253605387924,
+      "bm25_score": 25.170253605387924,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 6,
+      "bid": "b008",
+      "score": 22.545154422128462,
+      "bm25_score": 22.545154422128462,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 7,
+      "bid": "b019",
+      "score": 20.819656729339577,
+      "bm25_score": 20.819656729339577,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 8,
+      "bid": "b029",
+      "score": 19.585261795882904,
+      "bm25_score": 19.585261795882904,
+      "numeric_matches": 0
+    }
+  ],
+  "verification_response": {
+    "content": "{\"instance_id\":\"flaw_02_format\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b023\",\"b028\",\"b019\"],\"issue_tags\":[],\"rationale_short\":\"Table 1 reports ARC-Challenge heuristic ρ̄=0.3036 and LLM-as-a-Judge ρ̄=0.9546, with the parenthesized restricted-four-model value 0.9187. The table footnote explicitly states heuristic uses four open-source models and parentheses restrict LLM-as-a-Judge to those same four; the text confirms the rounded 0.30-to-0.92 comparison.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2163,
+      "completion_tokens": 141,
+      "total_tokens": 2304,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 2160
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.7875609239999903,
+    "raw_response": {
+      "id": "chatcmpl-Etbno5y0ua73GFLeFPQ9Miu6mrRSS",
+      "object": "chat.completion",
+      "created": 1796922060,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"flaw_02_format\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b023\",\"b028\",\"b019\"],\"issue_tags\":[],\"rationale_short\":\"Table 1 reports ARC-Challenge heuristic ρ̄=0.3036 and LLM-as-a-Judge ρ̄=0.9546, with the parenthesized restricted-four-model value 0.9187. The table footnote explicitly states heuristic uses four open-source models and parentheses restrict LLM-as-a-Judge to those same four; the text confirms the rounded 0.30-to-0.92 comparison.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2163,
+        "completion_tokens": 141,
+        "total_tokens": 2304,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 2160
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "preliminary_prediction": {
+    "instance_id": "flaw_02_format",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b023",
+      "b028",
+      "b019"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 1 reports ARC-Challenge heuristic ρ̄=0.3036 and LLM-as-a-Judge ρ̄=0.9546, with the parenthesized restricted-four-model value 0.9187. The table footnote explicitly states heuristic uses four open-source models and parentheses restrict LLM-as-a-Judge to those same four; the text confirms the rounded 0.30-to-0.92 comparison."
+  },
+  "invalid_preliminary_bids": [],
+  "self_check_response": {
+    "content": "{\"instance_id\":\"flaw_02_format\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b023\",\"b028\",\"b019\"],\"issue_tags\":[],\"rationale_short\":\"Table 1 reports ARC-Challenge heuristic mean Spearman correlation 0.3036 and LLM-as-a-Judge 0.9546, with 0.9187 in parentheses. Its footnote specifies that heuristic evaluation uses four open-source models and the parenthesized LLM value is restricted to those same four models. The text also describes the same comparison as 0.30 to 0.92.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2378,
+      "completion_tokens": 135,
+      "total_tokens": 2513,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2375,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.627646103999723,
+    "raw_response": {
+      "id": "chatcmpl-EtbnsZ1lN7MqiIyPgVtQx7mtoxgTr",
+      "object": "chat.completion",
+      "created": 1796922064,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"flaw_02_format\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b023\",\"b028\",\"b019\"],\"issue_tags\":[],\"rationale_short\":\"Table 1 reports ARC-Challenge heuristic mean Spearman correlation 0.3036 and LLM-as-a-Judge 0.9546, with 0.9187 in parentheses. Its footnote specifies that heuristic evaluation uses four open-source models and the parenthesized LLM value is restricted to those same four models. The text also describes the same comparison as 0.30 to 0.92.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2378,
+        "completion_tokens": 135,
+        "total_tokens": 2513,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2375,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "final_prediction": {
+    "instance_id": "flaw_02_format",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b023",
+      "b028",
+      "b019"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 1 reports ARC-Challenge heuristic mean Spearman correlation 0.3036 and LLM-as-a-Judge 0.9546, with 0.9187 in parentheses. Its footnote specifies that heuristic evaluation uses four open-source models and the parenthesized LLM value is restricted to those same four models. The text also describes the same comparison as 0.30 to 0.92."
+  },
+  "changed_by_self_check": true
+}

@@ -1,0 +1,4 @@
+jsonschema==4.26.0
+rank-bm25==0.2.2
+Markdown==3.11
+weasyprint==70.0

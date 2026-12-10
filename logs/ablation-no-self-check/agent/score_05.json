@@ -1,0 +1,147 @@
+{
+  "instance_id": "score_05",
+  "method": "agent",
+  "self_check_enabled": false,
+  "retrieval": [
+    {
+      "rank": 1,
+      "bid": "b036",
+      "score": 43.608826032200405,
+      "bm25_score": 39.608826032200405,
+      "numeric_matches": 4
+    },
+    {
+      "rank": 2,
+      "bid": "b039",
+      "score": 22.667861979173185,
+      "bm25_score": 20.667861979173185,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 3,
+      "bid": "b040",
+      "score": 18.765152122749544,
+      "bm25_score": 16.765152122749544,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 4,
+      "bid": "b018",
+      "score": 18.518082125379458,
+      "bm25_score": 16.518082125379458,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 5,
+      "bid": "b067",
+      "score": 16.28016664853684,
+      "bm25_score": 13.280166648536843,
+      "numeric_matches": 3
+    },
+    {
+      "rank": 6,
+      "bid": "b032",
+      "score": 15.697655109060651,
+      "bm25_score": 15.697655109060651,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 7,
+      "bid": "b084",
+      "score": 15.540301706174471,
+      "bm25_score": 13.540301706174471,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 8,
+      "bid": "b034",
+      "score": 14.744484178000402,
+      "bm25_score": 12.744484178000402,
+      "numeric_matches": 2
+    }
+  ],
+  "verification_response": {
+    "content": "{\"instance_id\":\"score_05\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b036\",\"b067\",\"b018\"],\"issue_tags\":[],\"rationale_short\":\"Section 4.3 explicitly states that on MMLU-Pro, under non-greedy inference, Llama-3.1 405B has 83.3% consistency and 73.4% of predictions are the same across all seeds. Table 6 corroborates the 83.3% CR under five seeds at temperature 0.7.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 3335,
+      "completion_tokens": 122,
+      "total_tokens": 3457,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 3332
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 4.237334941000881,
+    "raw_response": {
+      "id": "chatcmpl-Etbg1pEz3E0zezJEwgmKPaOA79Npq",
+      "object": "chat.completion",
+      "created": 1796921577,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"score_05\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b036\",\"b067\",\"b018\"],\"issue_tags\":[],\"rationale_short\":\"Section 4.3 explicitly states that on MMLU-Pro, under non-greedy inference, Llama-3.1 405B has 83.3% consistency and 73.4% of predictions are the same across all seeds. Table 6 corroborates the 83.3% CR under five seeds at temperature 0.7.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 3335,
+        "completion_tokens": 122,
+        "total_tokens": 3457,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 3332
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "preliminary_prediction": {
+    "instance_id": "score_05",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b036",
+      "b067",
+      "b018"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Section 4.3 explicitly states that on MMLU-Pro, under non-greedy inference, Llama-3.1 405B has 83.3% consistency and 73.4% of predictions are the same across all seeds. Table 6 corroborates the 83.3% CR under five seeds at temperature 0.7."
+  },
+  "invalid_preliminary_bids": [],
+  "self_check_response": null,
+  "final_prediction": {
+    "instance_id": "score_05",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b036",
+      "b067",
+      "b018"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Section 4.3 explicitly states that on MMLU-Pro, under non-greedy inference, Llama-3.1 405B has 83.3% consistency and 73.4% of predictions are the same across all seeds. Table 6 corroborates the 83.3% CR under five seeds at temperature 0.7."
+  },
+  "changed_by_self_check": false
+}

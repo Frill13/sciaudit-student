@@ -1,0 +1,200 @@
+{
+  "instance_id": "score_04",
+  "method": "agent",
+  "self_check_enabled": true,
+  "retrieval": [
+    {
+      "rank": 1,
+      "bid": "b034",
+      "score": 45.70614374506763,
+      "bm25_score": 38.70614374506763,
+      "numeric_matches": 7
+    },
+    {
+      "rank": 2,
+      "bid": "b040",
+      "score": 28.251302430011965,
+      "bm25_score": 24.251302430011965,
+      "numeric_matches": 4
+    },
+    {
+      "rank": 3,
+      "bid": "b065",
+      "score": 24.644574974427137,
+      "bm25_score": 18.644574974427137,
+      "numeric_matches": 6
+    },
+    {
+      "rank": 4,
+      "bid": "b063",
+      "score": 22.250051503723384,
+      "bm25_score": 16.250051503723384,
+      "numeric_matches": 6
+    },
+    {
+      "rank": 5,
+      "bid": "b069",
+      "score": 21.429917972301666,
+      "bm25_score": 15.429917972301668,
+      "numeric_matches": 6
+    },
+    {
+      "rank": 6,
+      "bid": "b067",
+      "score": 20.83737230748084,
+      "bm25_score": 14.837372307480841,
+      "numeric_matches": 6
+    },
+    {
+      "rank": 7,
+      "bid": "b036",
+      "score": 20.782244822746584,
+      "bm25_score": 18.782244822746584,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 8,
+      "bid": "b022",
+      "score": 19.61780390415482,
+      "bm25_score": 16.61780390415482,
+      "numeric_matches": 3
+    }
+  ],
+  "verification_response": {
+    "content": "{\"instance_id\":\"score_04\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b034\",\"b065\"],\"issue_tags\":[],\"rationale_short\":\"Section 4.2 explicitly states that changing choice order on MMLU-Pro yields 70.5% vs. 69.5% for Llama-3.1 405B versus 70B in one comparison and 75% vs. 63% in another. Table 5 confirms this is the Choice Order Robustness setting, with fixed prompts and altered choice order.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 4556,
+      "completion_tokens": 124,
+      "total_tokens": 4680,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4553,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.0851008059999003,
+    "raw_response": {
+      "id": "chatcmpl-EtbLrntwKfiFzozpGvT81nGQp9vqu",
+      "object": "chat.completion",
+      "created": 1796920327,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"score_04\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b034\",\"b065\"],\"issue_tags\":[],\"rationale_short\":\"Section 4.2 explicitly states that changing choice order on MMLU-Pro yields 70.5% vs. 69.5% for Llama-3.1 405B versus 70B in one comparison and 75% vs. 63% in another. Table 5 confirms this is the Choice Order Robustness setting, with fixed prompts and altered choice order.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 4556,
+        "completion_tokens": 124,
+        "total_tokens": 4680,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4553,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "preliminary_prediction": {
+    "instance_id": "score_04",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b034",
+      "b065"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Section 4.2 explicitly states that changing choice order on MMLU-Pro yields 70.5% vs. 69.5% for Llama-3.1 405B versus 70B in one comparison and 75% vs. 63% in another. Table 5 confirms this is the Choice Order Robustness setting, with fixed prompts and altered choice order."
+  },
+  "invalid_preliminary_bids": [],
+  "self_check_response": {
+    "content": "{\"instance_id\":\"score_04\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b034\"],\"issue_tags\":[],\"rationale_short\":\"Section 4.2 explicitly attributes the two MMLU-Pro comparisons for Llama-3.1 405B versus 70B—70.5% vs. 69.5% and 75% vs. 63%—to altering answer-choice order.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 4751,
+      "completion_tokens": 196,
+      "total_tokens": 4947,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4748,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 92,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 4.262931191999087,
+    "raw_response": {
+      "id": "chatcmpl-EtbLvUFoXjFSWcOMwngtnQqTY0zBH",
+      "object": "chat.completion",
+      "created": 1796920331,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"score_04\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b034\"],\"issue_tags\":[],\"rationale_short\":\"Section 4.2 explicitly attributes the two MMLU-Pro comparisons for Llama-3.1 405B versus 70B—70.5% vs. 69.5% and 75% vs. 63%—to altering answer-choice order.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 4751,
+        "completion_tokens": 196,
+        "total_tokens": 4947,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4748,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 92,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "final_prediction": {
+    "instance_id": "score_04",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b034"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Section 4.2 explicitly attributes the two MMLU-Pro comparisons for Llama-3.1 405B versus 70B—70.5% vs. 69.5% and 75% vs. 63%—to altering answer-choice order."
+  },
+  "changed_by_self_check": true
+}

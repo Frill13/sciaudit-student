@@ -1,0 +1,201 @@
+{
+  "instance_id": "score_06",
+  "method": "agent",
+  "self_check_enabled": true,
+  "retrieval": [
+    {
+      "rank": 1,
+      "bid": "b036",
+      "score": 45.5111019581375,
+      "bm25_score": 41.5111019581375,
+      "numeric_matches": 4
+    },
+    {
+      "rank": 2,
+      "bid": "b054",
+      "score": 18.84241208916463,
+      "bm25_score": 16.84241208916463,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 3,
+      "bid": "b039",
+      "score": 16.492776604419504,
+      "bm25_score": 14.492776604419504,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 4,
+      "bid": "b053",
+      "score": 16.01745901488573,
+      "bm25_score": 14.017459014885732,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 5,
+      "bid": "b017",
+      "score": 15.598909979646255,
+      "bm25_score": 13.598909979646255,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 6,
+      "bid": "b024",
+      "score": 15.035438385528089,
+      "bm25_score": 13.035438385528089,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 7,
+      "bid": "b018",
+      "score": 14.292285280607668,
+      "bm25_score": 12.292285280607668,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 8,
+      "bid": "b061",
+      "score": 12.564177003906469,
+      "bm25_score": 10.564177003906469,
+      "numeric_matches": 2
+    }
+  ],
+  "verification_response": {
+    "content": "{\"instance_id\":\"score_06\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b036\",\"b018\"],\"issue_tags\":[],\"rationale_short\":\"b036 explicitly reports that, in the MATH non-greedy analysis, 85% of Level 1 predictions are identical between seeds versus 29.6% for Level 5. b018 specifies non-greedy inference uses five random seeds at temperature 0.7.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2481,
+      "completion_tokens": 103,
+      "total_tokens": 2584,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2478,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 4.118204528000206,
+    "raw_response": {
+      "id": "chatcmpl-EtbM7V9ofWJmyekdWzdU2CbKkWH7H",
+      "object": "chat.completion",
+      "created": 1796920343,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"score_06\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b036\",\"b018\"],\"issue_tags\":[],\"rationale_short\":\"b036 explicitly reports that, in the MATH non-greedy analysis, 85% of Level 1 predictions are identical between seeds versus 29.6% for Level 5. b018 specifies non-greedy inference uses five random seeds at temperature 0.7.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2481,
+        "completion_tokens": 103,
+        "total_tokens": 2584,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2478,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "preliminary_prediction": {
+    "instance_id": "score_06",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b036",
+      "b018"
+    ],
+    "issue_tags": [],
+    "rationale_short": "b036 explicitly reports that, in the MATH non-greedy analysis, 85% of Level 1 predictions are identical between seeds versus 29.6% for Level 5. b018 specifies non-greedy inference uses five random seeds at temperature 0.7."
+  },
+  "invalid_preliminary_bids": [],
+  "self_check_response": {
+    "content": "{\"instance_id\":\"score_06\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b036\",\"b018\"],\"issue_tags\":[],\"rationale_short\":\"b036 explicitly states that in MATH non-greedy inference, 85% of Level 1 predictions are identical between seeds, versus 29.6% for Level 5. b018 specifies this task uses five random seeds at temperature 0.7.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2659,
+      "completion_tokens": 99,
+      "total_tokens": 2758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2656,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.4870933660004084,
+    "raw_response": {
+      "id": "chatcmpl-EtbMBFYAjojWck4qEEs16uCF7TOIj",
+      "object": "chat.completion",
+      "created": 1796920347,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"score_06\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b036\",\"b018\"],\"issue_tags\":[],\"rationale_short\":\"b036 explicitly states that in MATH non-greedy inference, 85% of Level 1 predictions are identical between seeds, versus 29.6% for Level 5. b018 specifies this task uses five random seeds at temperature 0.7.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2659,
+        "completion_tokens": 99,
+        "total_tokens": 2758,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2656,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "final_prediction": {
+    "instance_id": "score_06",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b036",
+      "b018"
+    ],
+    "issue_tags": [],
+    "rationale_short": "b036 explicitly states that in MATH non-greedy inference, 85% of Level 1 predictions are identical between seeds, versus 29.6% for Level 5. b018 specifies this task uses five random seeds at temperature 0.7."
+  },
+  "changed_by_self_check": true
+}

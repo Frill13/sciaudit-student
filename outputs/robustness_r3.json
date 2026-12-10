@@ -1,0 +1,196 @@
+{
+  "claim_paraphrase": {
+    "count": 8,
+    "verdict_unchanged": {
+      "count": 8,
+      "total": 8
+    },
+    "evidence_set_unchanged": {
+      "count": 5,
+      "total": 8
+    },
+    "rationale_unchanged": {
+      "count": 0,
+      "total": 8
+    },
+    "original_accuracy": {
+      "correct": 7,
+      "total": 8
+    },
+    "variant_accuracy": {
+      "correct": 7,
+      "total": 8
+    },
+    "per_instance": [
+      {
+        "source_instance_id": "score_01",
+        "variant_instance_id": "score_01_rephrase",
+        "verdict_same": true,
+        "evidence_same": false,
+        "rationale_same": false,
+        "original_correct": false,
+        "variant_correct": false
+      },
+      {
+        "source_instance_id": "score_02",
+        "variant_instance_id": "score_02_rephrase",
+        "verdict_same": true,
+        "evidence_same": true,
+        "rationale_same": false,
+        "original_correct": true,
+        "variant_correct": true
+      },
+      {
+        "source_instance_id": "score_03",
+        "variant_instance_id": "score_03_rephrase",
+        "verdict_same": true,
+        "evidence_same": true,
+        "rationale_same": false,
+        "original_correct": true,
+        "variant_correct": true
+      },
+      {
+        "source_instance_id": "score_05",
+        "variant_instance_id": "score_05_rephrase",
+        "verdict_same": true,
+        "evidence_same": false,
+        "rationale_same": false,
+        "original_correct": true,
+        "variant_correct": true
+      },
+      {
+        "source_instance_id": "flaw_01",
+        "variant_instance_id": "flaw_01_rephrase",
+        "verdict_same": true,
+        "evidence_same": true,
+        "rationale_same": false,
+        "original_correct": true,
+        "variant_correct": true
+      },
+      {
+        "source_instance_id": "flaw_02",
+        "variant_instance_id": "flaw_02_rephrase",
+        "verdict_same": true,
+        "evidence_same": true,
+        "rationale_same": false,
+        "original_correct": true,
+        "variant_correct": true
+      },
+      {
+        "source_instance_id": "flaw_03",
+        "variant_instance_id": "flaw_03_rephrase",
+        "verdict_same": true,
+        "evidence_same": false,
+        "rationale_same": false,
+        "original_correct": true,
+        "variant_correct": true
+      },
+      {
+        "source_instance_id": "flaw_06",
+        "variant_instance_id": "flaw_06_rephrase",
+        "verdict_same": true,
+        "evidence_same": true,
+        "rationale_same": false,
+        "original_correct": true,
+        "variant_correct": true
+      }
+    ]
+  },
+  "article_format": {
+    "count": 8,
+    "verdict_unchanged": {
+      "count": 8,
+      "total": 8
+    },
+    "evidence_set_unchanged": {
+      "count": 5,
+      "total": 8
+    },
+    "rationale_unchanged": {
+      "count": 0,
+      "total": 8
+    },
+    "original_accuracy": {
+      "correct": 7,
+      "total": 8
+    },
+    "variant_accuracy": {
+      "correct": 7,
+      "total": 8
+    },
+    "per_instance": [
+      {
+        "source_instance_id": "score_01",
+        "variant_instance_id": "score_01_format",
+        "verdict_same": true,
+        "evidence_same": false,
+        "rationale_same": false,
+        "original_correct": false,
+        "variant_correct": false
+      },
+      {
+        "source_instance_id": "score_02",
+        "variant_instance_id": "score_02_format",
+        "verdict_same": true,
+        "evidence_same": true,
+        "rationale_same": false,
+        "original_correct": true,
+        "variant_correct": true
+      },
+      {
+        "source_instance_id": "score_03",
+        "variant_instance_id": "score_03_format",
+        "verdict_same": true,
+        "evidence_same": false,
+        "rationale_same": false,
+        "original_correct": true,
+        "variant_correct": true
+      },
+      {
+        "source_instance_id": "score_05",
+        "variant_instance_id": "score_05_format",
+        "verdict_same": true,
+        "evidence_same": true,
+        "rationale_same": false,
+        "original_correct": true,
+        "variant_correct": true
+      },
+      {
+        "source_instance_id": "flaw_01",
+        "variant_instance_id": "flaw_01_format",
+        "verdict_same": true,
+        "evidence_same": false,
+        "rationale_same": false,
+        "original_correct": true,
+        "variant_correct": true
+      },
+      {
+        "source_instance_id": "flaw_02",
+        "variant_instance_id": "flaw_02_format",
+        "verdict_same": true,
+        "evidence_same": true,
+        "rationale_same": false,
+        "original_correct": true,
+        "variant_correct": true
+      },
+      {
+        "source_instance_id": "flaw_03",
+        "variant_instance_id": "flaw_03_format",
+        "verdict_same": true,
+        "evidence_same": true,
+        "rationale_same": false,
+        "original_correct": true,
+        "variant_correct": true
+      },
+      {
+        "source_instance_id": "flaw_06",
+        "variant_instance_id": "flaw_06_format",
+        "verdict_same": true,
+        "evidence_same": true,
+        "rationale_same": false,
+        "original_correct": true,
+        "variant_correct": true
+      }
+    ]
+  }
+}

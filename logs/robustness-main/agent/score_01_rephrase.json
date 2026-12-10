@@ -1,0 +1,203 @@
+{
+  "instance_id": "score_01_rephrase",
+  "method": "agent",
+  "self_check_enabled": true,
+  "retrieval": [
+    {
+      "rank": 1,
+      "bid": "b003",
+      "score": 13.200964023320566,
+      "bm25_score": 12.200964023320566,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 2,
+      "bid": "b060",
+      "score": 9.316834713321862,
+      "bm25_score": 8.316834713321862,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 3,
+      "bid": "b082",
+      "score": 9.287695033168204,
+      "bm25_score": 8.287695033168204,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 4,
+      "bid": "b039",
+      "score": 9.278960656571673,
+      "bm25_score": 8.278960656571673,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 5,
+      "bid": "b017",
+      "score": 9.12282714524254,
+      "bm25_score": 8.12282714524254,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 6,
+      "bid": "b061",
+      "score": 8.403750918551838,
+      "bm25_score": 7.403750918551838,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 7,
+      "bid": "b007",
+      "score": 7.146047370220497,
+      "bm25_score": 7.146047370220497,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 8,
+      "bid": "b022",
+      "score": 6.822705445859133,
+      "bm25_score": 6.822705445859133,
+      "numeric_matches": 0
+    }
+  ],
+  "verification_response": {
+    "content": "{\"instance_id\":\"score_01_rephrase\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b003\",\"b017\",\"b061\"],\"issue_tags\":[],\"rationale_short\":\"The abstract explicitly states that simple prompt paraphrasing on MMLU-Pro causes accuracy fluctuations of up to 10%. SCORE defines Prompt Robustness as testing ten semantically similar, non-adversarial prompts, and reports ten such predictions on MMLU-Pro.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2370,
+      "completion_tokens": 103,
+      "total_tokens": 2473,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2367,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.267370342999129,
+    "raw_response": {
+      "id": "chatcmpl-EtbhZM72tqmKyJMozCMDhb82m6tP3",
+      "object": "chat.completion",
+      "created": 1796921673,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"score_01_rephrase\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b003\",\"b017\",\"b061\"],\"issue_tags\":[],\"rationale_short\":\"The abstract explicitly states that simple prompt paraphrasing on MMLU-Pro causes accuracy fluctuations of up to 10%. SCORE defines Prompt Robustness as testing ten semantically similar, non-adversarial prompts, and reports ten such predictions on MMLU-Pro.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2370,
+        "completion_tokens": 103,
+        "total_tokens": 2473,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2367,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "preliminary_prediction": {
+    "instance_id": "score_01_rephrase",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b003",
+      "b017",
+      "b061"
+    ],
+    "issue_tags": [],
+    "rationale_short": "The abstract explicitly states that simple prompt paraphrasing on MMLU-Pro causes accuracy fluctuations of up to 10%. SCORE defines Prompt Robustness as testing ten semantically similar, non-adversarial prompts, and reports ten such predictions on MMLU-Pro."
+  },
+  "invalid_preliminary_bids": [],
+  "self_check_response": {
+    "content": "{\"instance_id\":\"score_01_rephrase\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b003\",\"b017\",\"b061\"],\"issue_tags\":[],\"rationale_short\":\"The abstract directly states that simple paraphrasing of prompts on MMLU-Pro causes accuracy fluctuations of up to 10%. SCORE's Prompt Robustness task uses ten semantically similar non-adversarial prompts, and the reported MMLU-Pro SCORE setup includes ten Prompt Robustness predictions.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2544,
+      "completion_tokens": 108,
+      "total_tokens": 2652,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2541,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.153426835000573,
+    "raw_response": {
+      "id": "chatcmpl-Etbhc5Rr3b2Faiv8fqqbqXy9blVRA",
+      "object": "chat.completion",
+      "created": 1796921676,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"score_01_rephrase\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b003\",\"b017\",\"b061\"],\"issue_tags\":[],\"rationale_short\":\"The abstract directly states that simple paraphrasing of prompts on MMLU-Pro causes accuracy fluctuations of up to 10%. SCORE's Prompt Robustness task uses ten semantically similar non-adversarial prompts, and the reported MMLU-Pro SCORE setup includes ten Prompt Robustness predictions.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2544,
+        "completion_tokens": 108,
+        "total_tokens": 2652,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2541,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "final_prediction": {
+    "instance_id": "score_01_rephrase",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b003",
+      "b017",
+      "b061"
+    ],
+    "issue_tags": [],
+    "rationale_short": "The abstract directly states that simple paraphrasing of prompts on MMLU-Pro causes accuracy fluctuations of up to 10%. SCORE's Prompt Robustness task uses ten semantically similar non-adversarial prompts, and the reported MMLU-Pro SCORE setup includes ten Prompt Robustness predictions."
+  },
+  "changed_by_self_check": true
+}

@@ -1,0 +1,186 @@
+{
+  "instance_id": "demo_01",
+  "method": "agent",
+  "retrieval": [
+    {
+      "rank": 1,
+      "bid": "b004",
+      "score": 2.469968481024278,
+      "bm25_score": 1.469968481024278,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 2,
+      "bid": "b003",
+      "score": 2.1898097822878864,
+      "bm25_score": 1.1898097822878866,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 3,
+      "bid": "b002",
+      "score": 0.9463520382957081,
+      "bm25_score": 0.9463520382957081,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 4,
+      "bid": "b001",
+      "score": 0.7896789505162141,
+      "bm25_score": 0.7896789505162141,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 5,
+      "bid": "b005",
+      "score": 0.2536480007273553,
+      "bm25_score": 0.2536480007273553,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 6,
+      "bid": "b006",
+      "score": 0.23644072429610263,
+      "bm25_score": 0.23644072429610263,
+      "numeric_matches": 0
+    }
+  ],
+  "verification_response": {
+    "content": "{\"instance_id\":\"demo_01\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b004\",\"b003\"],\"issue_tags\":[],\"rationale_short\":\"Both the Results text and Table 1 explicitly report that Method Z achieves 82.0% test accuracy on Dataset A.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 512,
+      "completion_tokens": 70,
+      "total_tokens": 582,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.396833209999386,
+    "raw_response": {
+      "id": "chatcmpl-EtaPXewcWMb54jqg1OmmM3ZxwhgyD",
+      "object": "chat.completion",
+      "created": 1796916711,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"demo_01\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b004\",\"b003\"],\"issue_tags\":[],\"rationale_short\":\"Both the Results text and Table 1 explicitly report that Method Z achieves 82.0% test accuracy on Dataset A.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 512,
+        "completion_tokens": 70,
+        "total_tokens": 582,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "preliminary_prediction": {
+    "instance_id": "demo_01",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b004",
+      "b003"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Both the Results text and Table 1 explicitly report that Method Z achieves 82.0% test accuracy on Dataset A."
+  },
+  "invalid_preliminary_bids": [],
+  "self_check_response": {
+    "content": "{\"instance_id\":\"demo_01\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b004\",\"b003\"],\"issue_tags\":[],\"rationale_short\":\"Results text and Table 1 both explicitly report Method Z achieving 82.0% accuracy on Dataset A; the table specifies this is test accuracy.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 646,
+      "completion_tokens": 75,
+      "total_tokens": 721,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.254423314001542,
+    "raw_response": {
+      "id": "chatcmpl-EtaPa6Sx3e96ri5x8a2HaY1mX8Eor",
+      "object": "chat.completion",
+      "created": 1796916714,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"demo_01\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b004\",\"b003\"],\"issue_tags\":[],\"rationale_short\":\"Results text and Table 1 both explicitly report Method Z achieving 82.0% accuracy on Dataset A; the table specifies this is test accuracy.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 646,
+        "completion_tokens": 75,
+        "total_tokens": 721,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "final_prediction": {
+    "instance_id": "demo_01",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b004",
+      "b003"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Results text and Table 1 both explicitly report Method Z achieving 82.0% accuracy on Dataset A; the table specifies this is test accuracy."
+  },
+  "changed_by_self_check": true
+}

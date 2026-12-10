@@ -1,0 +1,39 @@
+{
+  "run_name": "retrieved-context-baseline",
+  "method": "baseline",
+  "input": "data/submission/inputs.jsonl",
+  "output": "outputs/llm_retrieved_context.jsonl",
+  "config": {
+    "model": "gpt-5.6-terra",
+    "temperature": null,
+    "max_tokens": 1200,
+    "baseline_full_paper": false,
+    "top_k": 8,
+    "numeric_boost": 1.0,
+    "enable_self_check": true,
+    "timeout_seconds": 180,
+    "max_retries": 4,
+    "retry_backoff_seconds": 2.0
+  },
+  "requested_model": "gpt-5.6-terra",
+  "instance_ids": [
+    "score_01",
+    "score_02",
+    "score_03",
+    "score_04",
+    "score_05",
+    "score_06",
+    "flaw_01",
+    "flaw_02",
+    "flaw_03",
+    "flaw_04",
+    "flaw_05",
+    "flaw_06"
+  ],
+  "usage_total": {
+    "prompt_tokens": 34346,
+    "completion_tokens": 1429,
+    "total_tokens": 35775
+  },
+  "created_at": "2026-12-10T16:54:12.539108+00:00"
+}

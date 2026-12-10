@@ -1,0 +1,133 @@
+{
+  "instance_id": "flaw_01",
+  "method": "baseline",
+  "baseline_full_paper": true,
+  "supplied_bids": [
+    "b001",
+    "b003",
+    "b005",
+    "b006",
+    "b007",
+    "b008",
+    "b009",
+    "b011",
+    "b013",
+    "b015",
+    "b016",
+    "b018",
+    "b019",
+    "b022",
+    "b023",
+    "b025",
+    "b026",
+    "b027",
+    "b028",
+    "b029",
+    "b031",
+    "b032",
+    "b033",
+    "b035",
+    "b036",
+    "b037",
+    "b039",
+    "b041",
+    "b043",
+    "b045",
+    "b046",
+    "b047",
+    "b048",
+    "b049",
+    "b050",
+    "b051",
+    "b053",
+    "b054",
+    "b055",
+    "b056",
+    "b057",
+    "b058",
+    "b059",
+    "b060",
+    "b061",
+    "b063",
+    "b065",
+    "b067",
+    "b068",
+    "b069",
+    "b070",
+    "b071",
+    "b073"
+  ],
+  "retrieval": [],
+  "response": {
+    "content": "{\"instance_id\":\"flaw_01\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b008\",\"b028\",\"b022\",\"b053\",\"b054\",\"b055\"],\"issue_tags\":[],\"rationale_short\":\"The article explicitly reports for Gemma-2 on ARC-Challenge a heuristic accuracy range of 0.25–0.90 with standard deviation 0.28, versus an LLM-as-a-Judge range of 0.17 with standard deviation 0.005 (b008, b028). ARC-Challenge uses the shared set of 12 prompt templates (b022, b053–b055).\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 11782,
+      "completion_tokens": 142,
+      "total_tokens": 11924,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11779,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 4.3858784590011055,
+    "raw_response": {
+      "id": "chatcmpl-EtbMxD6HoOWm2tpUpFjtcNIK0Gi07",
+      "object": "chat.completion",
+      "created": 1796920395,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"flaw_01\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b008\",\"b028\",\"b022\",\"b053\",\"b054\",\"b055\"],\"issue_tags\":[],\"rationale_short\":\"The article explicitly reports for Gemma-2 on ARC-Challenge a heuristic accuracy range of 0.25–0.90 with standard deviation 0.28, versus an LLM-as-a-Judge range of 0.17 with standard deviation 0.005 (b008, b028). ARC-Challenge uses the shared set of 12 prompt templates (b022, b053–b055).\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 11782,
+        "completion_tokens": 142,
+        "total_tokens": 11924,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11779,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "prediction": {
+    "instance_id": "flaw_01",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b008",
+      "b028",
+      "b022",
+      "b053",
+      "b054",
+      "b055"
+    ],
+    "issue_tags": [],
+    "rationale_short": "The article explicitly reports for Gemma-2 on ARC-Challenge a heuristic accuracy range of 0.25–0.90 with standard deviation 0.28, versus an LLM-as-a-Judge range of 0.17 with standard deviation 0.005 (b008, b028). ARC-Challenge uses the shared set of 12 prompt templates (b022, b053–b055)."
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "instance_id": "score_01",
+  "method": "baseline",
+  "baseline_full_paper": true,
+  "supplied_bids": [
+    "b001",
+    "b003",
+    "b005",
+    "b006",
+    "b007",
+    "b008",
+    "b010",
+    "b013",
+    "b014",
+    "b016",
+    "b017",
+    "b018",
+    "b019",
+    "b020",
+    "b022",
+    "b024",
+    "b025",
+    "b028",
+    "b029",
+    "b030",
+    "b031",
+    "b032",
+    "b034",
+    "b036",
+    "b037",
+    "b039",
+    "b040",
+    "b042",
+    "b044",
+    "b045",
+    "b047",
+    "b048",
+    "b049",
+    "b050",
+    "b051",
+    "b053",
+    "b054",
+    "b055",
+    "b056",
+    "b057",
+    "b058",
+    "b060",
+    "b061",
+    "b063",
+    "b065",
+    "b067",
+    "b069",
+    "b072",
+    "b073",
+    "b074",
+    "b076",
+    "b077",
+    "b078",
+    "b080",
+    "b081",
+    "b082",
+    "b084"
+  ],
+  "retrieval": [],
+  "response": {
+    "content": "{\"instance_id\":\"score_01\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b003\",\"b016\",\"b063\"],\"issue_tags\":[],\"rationale_short\":\"The abstract explicitly states that simple prompt paraphrasing on MMLU-Pro causes accuracy fluctuations of up to 10% (b003). The prompt-robustness task uses ten semantically similar, non-adversarial prompts (b016), and Table 4 reports MMLU-Pro prompt ranges including 52.5–65.2% (12.7 points) and 54.8–68.3% (13.5 points), supporting the stated up-to-10% magnitude (b063).\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 14625,
+      "completion_tokens": 154,
+      "total_tokens": 14779,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14622,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.9283087989988417,
+    "raw_response": {
+      "id": "chatcmpl-EtbHKz1ziHCVFJfdPmcxXorFpIs0T",
+      "object": "chat.completion",
+      "created": 1796920046,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"score_01\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b003\",\"b016\",\"b063\"],\"issue_tags\":[],\"rationale_short\":\"The abstract explicitly states that simple prompt paraphrasing on MMLU-Pro causes accuracy fluctuations of up to 10% (b003). The prompt-robustness task uses ten semantically similar, non-adversarial prompts (b016), and Table 4 reports MMLU-Pro prompt ranges including 52.5–65.2% (12.7 points) and 54.8–68.3% (13.5 points), supporting the stated up-to-10% magnitude (b063).\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 14625,
+        "completion_tokens": 154,
+        "total_tokens": 14779,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14622,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "prediction": {
+    "instance_id": "score_01",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b003",
+      "b016",
+      "b063"
+    ],
+    "issue_tags": [],
+    "rationale_short": "The abstract explicitly states that simple prompt paraphrasing on MMLU-Pro causes accuracy fluctuations of up to 10% (b003). The prompt-robustness task uses ten semantically similar, non-adversarial prompts (b016), and Table 4 reports MMLU-Pro prompt ranges including 52.5–65.2% (12.7 points) and 54.8–68.3% (13.5 points), supporting the stated up-to-10% magnitude (b063)."
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "instance_id": "flaw_06_rephrase",
+  "method": "agent",
+  "self_check_enabled": true,
+  "retrieval": [
+    {
+      "rank": 1,
+      "bid": "b070",
+      "score": 44.164913922673264,
+      "bm25_score": 39.164913922673264,
+      "numeric_matches": 5
+    },
+    {
+      "rank": 2,
+      "bid": "b028",
+      "score": 23.149276826058287,
+      "bm25_score": 22.149276826058287,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 3,
+      "bid": "b027",
+      "score": 22.232299278451684,
+      "bm25_score": 21.232299278451684,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 4,
+      "bid": "b073",
+      "score": 19.21200741886895,
+      "bm25_score": 18.21200741886895,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 5,
+      "bid": "b008",
+      "score": 18.52144927276984,
+      "bm25_score": 17.52144927276984,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 6,
+      "bid": "b009",
+      "score": 16.75315541105123,
+      "bm25_score": 15.753155411051232,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 7,
+      "bid": "b029",
+      "score": 13.612811891251088,
+      "bm25_score": 12.612811891251088,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 8,
+      "bid": "b022",
+      "score": 13.55376071199436,
+      "bm25_score": 12.55376071199436,
+      "numeric_matches": 1
+    }
+  ],
+  "verification_response": {
+    "content": "{\"instance_id\":\"flaw_06_rephrase\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b070\",\"b073\"],\"issue_tags\":[],\"rationale_short\":\"Table 5 directly reports heuristic versus LLM-as-a-Judge standard deviations of 0.1413 to 0.0182 for Llama-2 and 0.0389 to 0.0098 for Mistral; the appendix text identifies these as the two earlier instruction-tuned models.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2218,
+      "completion_tokens": 111,
+      "total_tokens": 2329,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 2215
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.975772382998912,
+    "raw_response": {
+      "id": "chatcmpl-EtboCsp8ZO2I53m6aSv64cWYBopfS",
+      "object": "chat.completion",
+      "created": 1796922084,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"flaw_06_rephrase\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b070\",\"b073\"],\"issue_tags\":[],\"rationale_short\":\"Table 5 directly reports heuristic versus LLM-as-a-Judge standard deviations of 0.1413 to 0.0182 for Llama-2 and 0.0389 to 0.0098 for Mistral; the appendix text identifies these as the two earlier instruction-tuned models.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2218,
+        "completion_tokens": 111,
+        "total_tokens": 2329,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 2215
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "preliminary_prediction": {
+    "instance_id": "flaw_06_rephrase",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b070",
+      "b073"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 5 directly reports heuristic versus LLM-as-a-Judge standard deviations of 0.1413 to 0.0182 for Llama-2 and 0.0389 to 0.0098 for Mistral; the appendix text identifies these as the two earlier instruction-tuned models."
+  },
+  "invalid_preliminary_bids": [],
+  "self_check_response": {
+    "content": "{\"instance_id\":\"flaw_06_rephrase\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b070\",\"b073\"],\"issue_tags\":[],\"rationale_short\":\"Table 5 directly reports heuristic-to-LLM-as-a-Judge standard-deviation reductions from 0.1413 to 0.0182 for Llama-2 and from 0.0389 to 0.0098 for Mistral. The appendix identifies these as two earlier instruction-tuned models.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2399,
+      "completion_tokens": 113,
+      "total_tokens": 2512,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2396,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 4.663628135000181,
+    "raw_response": {
+      "id": "chatcmpl-EtboFqj6vrjqYkI9Hf3WoR0fngGu6",
+      "object": "chat.completion",
+      "created": 1796922087,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"flaw_06_rephrase\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b070\",\"b073\"],\"issue_tags\":[],\"rationale_short\":\"Table 5 directly reports heuristic-to-LLM-as-a-Judge standard-deviation reductions from 0.1413 to 0.0182 for Llama-2 and from 0.0389 to 0.0098 for Mistral. The appendix identifies these as two earlier instruction-tuned models.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2399,
+        "completion_tokens": 113,
+        "total_tokens": 2512,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2396,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "final_prediction": {
+    "instance_id": "flaw_06_rephrase",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b070",
+      "b073"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 5 directly reports heuristic-to-LLM-as-a-Judge standard-deviation reductions from 0.1413 to 0.0182 for Llama-2 and from 0.0389 to 0.0098 for Mistral. The appendix identifies these as two earlier instruction-tuned models."
+  },
+  "changed_by_self_check": true
+}

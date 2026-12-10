@@ -1,0 +1,199 @@
+{
+  "instance_id": "score_01",
+  "method": "agent",
+  "self_check_enabled": true,
+  "retrieval": [
+    {
+      "rank": 1,
+      "bid": "b003",
+      "score": 27.756332854318558,
+      "bm25_score": 26.756332854318558,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 2,
+      "bid": "b032",
+      "score": 13.490806625734457,
+      "bm25_score": 12.490806625734457,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 3,
+      "bid": "b007",
+      "score": 11.48740152259593,
+      "bm25_score": 11.48740152259593,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 4,
+      "bid": "b028",
+      "score": 11.214427484922053,
+      "bm25_score": 11.214427484922053,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 5,
+      "bid": "b082",
+      "score": 11.00223246878833,
+      "bm25_score": 10.00223246878833,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 6,
+      "bid": "b017",
+      "score": 10.985339894656875,
+      "bm25_score": 9.985339894656875,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 7,
+      "bid": "b074",
+      "score": 10.649770798968392,
+      "bm25_score": 10.649770798968392,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 8,
+      "bid": "b018",
+      "score": 10.426307500730164,
+      "bm25_score": 10.426307500730164,
+      "numeric_matches": 0
+    }
+  ],
+  "verification_response": {
+    "content": "{\"instance_id\":\"score_01\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b003\"],\"issue_tags\":[],\"rationale_short\":\"The abstract explicitly states that simple paraphrasing of prompts on MMLU-Pro causes accuracy fluctuations of up to 10% in the SCORE framework.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2553,
+      "completion_tokens": 111,
+      "total_tokens": 2664,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2550,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 33,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.240194018000693,
+    "raw_response": {
+      "id": "chatcmpl-EtbLWxXvewKtYJkaMZq2VkNzFiplQ",
+      "object": "chat.completion",
+      "created": 1796920306,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"score_01\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b003\"],\"issue_tags\":[],\"rationale_short\":\"The abstract explicitly states that simple paraphrasing of prompts on MMLU-Pro causes accuracy fluctuations of up to 10% in the SCORE framework.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2553,
+        "completion_tokens": 111,
+        "total_tokens": 2664,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2550,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 33,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "preliminary_prediction": {
+    "instance_id": "score_01",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b003"
+    ],
+    "issue_tags": [],
+    "rationale_short": "The abstract explicitly states that simple paraphrasing of prompts on MMLU-Pro causes accuracy fluctuations of up to 10% in the SCORE framework."
+  },
+  "invalid_preliminary_bids": [],
+  "self_check_response": {
+    "content": "{\"instance_id\":\"score_01\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b003\"],\"issue_tags\":[],\"rationale_short\":\"The abstract explicitly states that simple paraphrasing of prompts on MMLU-Pro causes accuracy fluctuations of up to 10% in SCORE.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2696,
+      "completion_tokens": 70,
+      "total_tokens": 2766,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2693,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 4.324557359999744,
+    "raw_response": {
+      "id": "chatcmpl-EtbLamal9qTP1a3gUlQBY3pjEkYuy",
+      "object": "chat.completion",
+      "created": 1796920310,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"score_01\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b003\"],\"issue_tags\":[],\"rationale_short\":\"The abstract explicitly states that simple paraphrasing of prompts on MMLU-Pro causes accuracy fluctuations of up to 10% in SCORE.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2696,
+        "completion_tokens": 70,
+        "total_tokens": 2766,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2693,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "final_prediction": {
+    "instance_id": "score_01",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b003"
+    ],
+    "issue_tags": [],
+    "rationale_short": "The abstract explicitly states that simple paraphrasing of prompts on MMLU-Pro causes accuracy fluctuations of up to 10% in SCORE."
+  },
+  "changed_by_self_check": true
+}

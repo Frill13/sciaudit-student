@@ -1,0 +1,201 @@
+{
+  "instance_id": "score_03_format",
+  "method": "agent",
+  "self_check_enabled": true,
+  "retrieval": [
+    {
+      "rank": 1,
+      "bid": "b029",
+      "score": 53.950571558423334,
+      "bm25_score": 48.950571558423334,
+      "numeric_matches": 5
+    },
+    {
+      "rank": 2,
+      "bid": "b040",
+      "score": 36.99705662642417,
+      "bm25_score": 33.99705662642417,
+      "numeric_matches": 3
+    },
+    {
+      "rank": 3,
+      "bid": "b063",
+      "score": 36.500246128641635,
+      "bm25_score": 31.50024612864164,
+      "numeric_matches": 5
+    },
+    {
+      "rank": 4,
+      "bid": "b034",
+      "score": 33.420498363275755,
+      "bm25_score": 30.420498363275755,
+      "numeric_matches": 3
+    },
+    {
+      "rank": 5,
+      "bid": "b069",
+      "score": 32.44139466238468,
+      "bm25_score": 27.441394662384685,
+      "numeric_matches": 5
+    },
+    {
+      "rank": 6,
+      "bid": "b065",
+      "score": 30.991446343636188,
+      "bm25_score": 26.991446343636188,
+      "numeric_matches": 4
+    },
+    {
+      "rank": 7,
+      "bid": "b067",
+      "score": 30.77290820736101,
+      "bm25_score": 25.77290820736101,
+      "numeric_matches": 5
+    },
+    {
+      "rank": 8,
+      "bid": "b024",
+      "score": 25.270376191380258,
+      "bm25_score": 22.270376191380258,
+      "numeric_matches": 3
+    }
+  ],
+  "verification_response": {
+    "content": "{\"instance_id\":\"score_03_format\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b063\",\"b029\"],\"issue_tags\":[],\"rationale_short\":\"Table 4's MMLU-Pro prompt-robustness rows report CR 70.8% for Llama-3 70B and 72.0% for Llama-3.1 70B; mean accuracies are 59.1% and 65.7%, respectively, a 6.6-point difference. Section 4.1 states these consistencies are comparable and confirms the 6.6% higher mean accuracy for Llama-3.1 70B.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 4539,
+      "completion_tokens": 150,
+      "total_tokens": 4689,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4536,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.5690524820001883,
+    "raw_response": {
+      "id": "chatcmpl-EtbiC09yY4JtMeNJxkLaNFgjjM6iV",
+      "object": "chat.completion",
+      "created": 1796921712,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"score_03_format\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b063\",\"b029\"],\"issue_tags\":[],\"rationale_short\":\"Table 4's MMLU-Pro prompt-robustness rows report CR 70.8% for Llama-3 70B and 72.0% for Llama-3.1 70B; mean accuracies are 59.1% and 65.7%, respectively, a 6.6-point difference. Section 4.1 states these consistencies are comparable and confirms the 6.6% higher mean accuracy for Llama-3.1 70B.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 4539,
+        "completion_tokens": 150,
+        "total_tokens": 4689,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4536,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "preliminary_prediction": {
+    "instance_id": "score_03_format",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b063",
+      "b029"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 4's MMLU-Pro prompt-robustness rows report CR 70.8% for Llama-3 70B and 72.0% for Llama-3.1 70B; mean accuracies are 59.1% and 65.7%, respectively, a 6.6-point difference. Section 4.1 states these consistencies are comparable and confirms the 6.6% higher mean accuracy for Llama-3.1 70B."
+  },
+  "invalid_preliminary_bids": [],
+  "self_check_response": {
+    "content": "{\"instance_id\":\"score_03_format\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b063\",\"b029\"],\"issue_tags\":[],\"rationale_short\":\"The MMLU-Pro prompt-robustness rows in Table 4 report CRs of 70.8% for Llama-3 70B and 72.0% for Llama-3.1 70B. Their mean accuracies are 59.1% and 65.7%, respectively, so Llama-3.1 70B is higher by 6.6 percentage points. Section 4.1 explicitly characterizes the consistency as comparable.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 4762,
+      "completion_tokens": 146,
+      "total_tokens": 4908,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4759,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 4.173822606999238,
+    "raw_response": {
+      "id": "chatcmpl-EtbiGdvRT2KMITkgOxwjB7YeJO62N",
+      "object": "chat.completion",
+      "created": 1796921716,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"score_03_format\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b063\",\"b029\"],\"issue_tags\":[],\"rationale_short\":\"The MMLU-Pro prompt-robustness rows in Table 4 report CRs of 70.8% for Llama-3 70B and 72.0% for Llama-3.1 70B. Their mean accuracies are 59.1% and 65.7%, respectively, so Llama-3.1 70B is higher by 6.6 percentage points. Section 4.1 explicitly characterizes the consistency as comparable.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 4762,
+        "completion_tokens": 146,
+        "total_tokens": 4908,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4759,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "final_prediction": {
+    "instance_id": "score_03_format",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b063",
+      "b029"
+    ],
+    "issue_tags": [],
+    "rationale_short": "The MMLU-Pro prompt-robustness rows in Table 4 report CRs of 70.8% for Llama-3 70B and 72.0% for Llama-3.1 70B. Their mean accuracies are 59.1% and 65.7%, respectively, so Llama-3.1 70B is higher by 6.6 percentage points. Section 4.1 explicitly characterizes the consistency as comparable."
+  },
+  "changed_by_self_check": true
+}

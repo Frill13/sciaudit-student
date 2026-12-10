@@ -1,0 +1,201 @@
+{
+  "instance_id": "score_02",
+  "method": "agent",
+  "self_check_enabled": true,
+  "retrieval": [
+    {
+      "rank": 1,
+      "bid": "b063",
+      "score": 25.76278243178407,
+      "bm25_score": 21.76278243178407,
+      "numeric_matches": 4
+    },
+    {
+      "rank": 2,
+      "bid": "b069",
+      "score": 24.36482106723371,
+      "bm25_score": 20.36482106723371,
+      "numeric_matches": 4
+    },
+    {
+      "rank": 3,
+      "bid": "b028",
+      "score": 22.274167355520365,
+      "bm25_score": 18.274167355520365,
+      "numeric_matches": 4
+    },
+    {
+      "rank": 4,
+      "bid": "b067",
+      "score": 21.37149287696932,
+      "bm25_score": 18.37149287696932,
+      "numeric_matches": 3
+    },
+    {
+      "rank": 5,
+      "bid": "b040",
+      "score": 19.023715308568136,
+      "bm25_score": 17.023715308568136,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 6,
+      "bid": "b065",
+      "score": 18.084720998996637,
+      "bm25_score": 16.084720998996637,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 7,
+      "bid": "b018",
+      "score": 15.963666804636357,
+      "bm25_score": 13.963666804636357,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 8,
+      "bid": "b032",
+      "score": 14.057270791699697,
+      "bm25_score": 12.057270791699697,
+      "numeric_matches": 2
+    }
+  ],
+  "verification_response": {
+    "content": "{\"instance_id\":\"score_02\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b063\",\"b028\"],\"issue_tags\":[],\"rationale_short\":\"Table 4 reports MATH prompt-robustness mean accuracy of 70.9% for Mistral Large 123B and 40.7% for Mistral Nemo 12B; Section 4.1 states the same comparison.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 4576,
+      "completion_tokens": 97,
+      "total_tokens": 4673,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4573,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.1406413090007845,
+    "raw_response": {
+      "id": "chatcmpl-EtbLei9hy12803AfDvxt6I7wsOFhv",
+      "object": "chat.completion",
+      "created": 1796920314,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"score_02\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b063\",\"b028\"],\"issue_tags\":[],\"rationale_short\":\"Table 4 reports MATH prompt-robustness mean accuracy of 70.9% for Mistral Large 123B and 40.7% for Mistral Nemo 12B; Section 4.1 states the same comparison.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 4576,
+        "completion_tokens": 97,
+        "total_tokens": 4673,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4573,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "preliminary_prediction": {
+    "instance_id": "score_02",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b063",
+      "b028"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 4 reports MATH prompt-robustness mean accuracy of 70.9% for Mistral Large 123B and 40.7% for Mistral Nemo 12B; Section 4.1 states the same comparison."
+  },
+  "invalid_preliminary_bids": [],
+  "self_check_response": {
+    "content": "{\"instance_id\":\"score_02\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b063\",\"b028\"],\"issue_tags\":[],\"rationale_short\":\"Table 4 reports MATH prompt-robustness mean accuracy of 70.9% for Mistral Large 123B and 40.7% for Mistral Nemo 12B. Section 4.1 explicitly states this comparison.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 4745,
+      "completion_tokens": 97,
+      "total_tokens": 4842,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4742,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.494865849999769,
+    "raw_response": {
+      "id": "chatcmpl-EtbLhVvtBA6bDX96XZItsutO4RfXb",
+      "object": "chat.completion",
+      "created": 1796920317,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"score_02\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b063\",\"b028\"],\"issue_tags\":[],\"rationale_short\":\"Table 4 reports MATH prompt-robustness mean accuracy of 70.9% for Mistral Large 123B and 40.7% for Mistral Nemo 12B. Section 4.1 explicitly states this comparison.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 4745,
+        "completion_tokens": 97,
+        "total_tokens": 4842,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4742,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "final_prediction": {
+    "instance_id": "score_02",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b063",
+      "b028"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 4 reports MATH prompt-robustness mean accuracy of 70.9% for Mistral Large 123B and 40.7% for Mistral Nemo 12B. Section 4.1 explicitly states this comparison."
+  },
+  "changed_by_self_check": true
+}

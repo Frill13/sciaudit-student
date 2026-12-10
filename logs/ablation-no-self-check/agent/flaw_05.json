@@ -1,0 +1,143 @@
+{
+  "instance_id": "flaw_05",
+  "method": "agent",
+  "self_check_enabled": false,
+  "retrieval": [
+    {
+      "rank": 1,
+      "bid": "b069",
+      "score": 59.791408191975314,
+      "bm25_score": 57.791408191975314,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 2,
+      "bid": "b035",
+      "score": 31.85686063078873,
+      "bm25_score": 31.85686063078873,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 3,
+      "bid": "b067",
+      "score": 27.4371789339289,
+      "bm25_score": 27.4371789339289,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 4,
+      "bid": "b009",
+      "score": 16.875768803110507,
+      "bm25_score": 16.875768803110507,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 5,
+      "bid": "b037",
+      "score": 16.450743502280233,
+      "bm25_score": 16.450743502280233,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 6,
+      "bid": "b068",
+      "score": 14.16938579384448,
+      "bm25_score": 14.16938579384448,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 7,
+      "bid": "b008",
+      "score": 13.943485303850512,
+      "bm25_score": 13.943485303850512,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 8,
+      "bid": "b018",
+      "score": 13.289072775958545,
+      "bm25_score": 13.289072775958545,
+      "numeric_matches": 0
+    }
+  ],
+  "verification_response": {
+    "content": "{\"instance_id\":\"flaw_05\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b069\"],\"issue_tags\":[],\"rationale_short\":\"Table 4 explicitly reports Combined Human–Human Fleiss' κ = 0.9010 among three annotators and Combined Human–LLM Cohen's κ = 0.9247 between majority-voted human labels and LLM-as-a-Judge labels, distinguishing the two measures and their definitions.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2300,
+      "completion_tokens": 104,
+      "total_tokens": 2404,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 2297
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 5.126211858001625,
+    "raw_response": {
+      "id": "chatcmpl-EtbgPiZ1anepewlp2tMFHB15gmoQy",
+      "object": "chat.completion",
+      "created": 1796921601,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"flaw_05\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b069\"],\"issue_tags\":[],\"rationale_short\":\"Table 4 explicitly reports Combined Human–Human Fleiss' κ = 0.9010 among three annotators and Combined Human–LLM Cohen's κ = 0.9247 between majority-voted human labels and LLM-as-a-Judge labels, distinguishing the two measures and their definitions.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2300,
+        "completion_tokens": 104,
+        "total_tokens": 2404,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 2297
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "preliminary_prediction": {
+    "instance_id": "flaw_05",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b069"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 4 explicitly reports Combined Human–Human Fleiss' κ = 0.9010 among three annotators and Combined Human–LLM Cohen's κ = 0.9247 between majority-voted human labels and LLM-as-a-Judge labels, distinguishing the two measures and their definitions."
+  },
+  "invalid_preliminary_bids": [],
+  "self_check_response": null,
+  "final_prediction": {
+    "instance_id": "flaw_05",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b069"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 4 explicitly reports Combined Human–Human Fleiss' κ = 0.9010 among three annotators and Combined Human–LLM Cohen's κ = 0.9247 between majority-voted human labels and LLM-as-a-Judge labels, distinguishing the two measures and their definitions."
+  },
+  "changed_by_self_check": false
+}

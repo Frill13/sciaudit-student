@@ -1,0 +1,170 @@
+{
+  "count": 12,
+  "verdict_accuracy": {
+    "correct": 11,
+    "total": 12,
+    "value": 0.9166666666666666
+  },
+  "evidence_micro": {
+    "tp": 17,
+    "fp": 5,
+    "fn": 8,
+    "precision": 0.7727272727272727,
+    "recall": 0.68
+  },
+  "evidence_macro": {
+    "precision": 0.8333333333333334,
+    "recall": 0.7361111111111112
+  },
+  "verdict_f1_by_class": {
+    "contradicted": 0.0,
+    "warranted": 0.9565217391304348
+  },
+  "verdict_macro_f1": 0.4782608695652174,
+  "confusion": [
+    {
+      "gold": "contradicted",
+      "predicted": "warranted",
+      "count": 1
+    },
+    {
+      "gold": "warranted",
+      "predicted": "warranted",
+      "count": 11
+    }
+  ],
+  "per_instance": [
+    {
+      "instance_id": "flaw_01",
+      "gold_verdict": "warranted",
+      "predicted_verdict": "warranted",
+      "verdict_correct": true,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "instance_id": "flaw_02",
+      "gold_verdict": "warranted",
+      "predicted_verdict": "warranted",
+      "verdict_correct": true,
+      "evidence_precision": 0.5,
+      "evidence_recall": 1.0,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "instance_id": "flaw_03",
+      "gold_verdict": "warranted",
+      "predicted_verdict": "warranted",
+      "verdict_correct": true,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.5,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "instance_id": "flaw_04",
+      "gold_verdict": "warranted",
+      "predicted_verdict": "warranted",
+      "verdict_correct": true,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.5,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "instance_id": "flaw_05",
+      "gold_verdict": "warranted",
+      "predicted_verdict": "warranted",
+      "verdict_correct": true,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.5,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "instance_id": "flaw_06",
+      "gold_verdict": "warranted",
+      "predicted_verdict": "warranted",
+      "verdict_correct": true,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "instance_id": "score_01",
+      "gold_verdict": "contradicted",
+      "predicted_verdict": "warranted",
+      "verdict_correct": false,
+      "evidence_precision": 0.3333333333333333,
+      "evidence_recall": 0.3333333333333333,
+      "tp": 1,
+      "fp": 2,
+      "fn": 2
+    },
+    {
+      "instance_id": "score_02",
+      "gold_verdict": "warranted",
+      "predicted_verdict": "warranted",
+      "verdict_correct": true,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "instance_id": "score_03",
+      "gold_verdict": "warranted",
+      "predicted_verdict": "warranted",
+      "verdict_correct": true,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "instance_id": "score_04",
+      "gold_verdict": "warranted",
+      "predicted_verdict": "warranted",
+      "verdict_correct": true,
+      "evidence_precision": 0.5,
+      "evidence_recall": 1.0,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "instance_id": "score_05",
+      "gold_verdict": "warranted",
+      "predicted_verdict": "warranted",
+      "verdict_correct": true,
+      "evidence_precision": 0.6666666666666666,
+      "evidence_recall": 0.5,
+      "tp": 2,
+      "fp": 1,
+      "fn": 2
+    },
+    {
+      "instance_id": "score_06",
+      "gold_verdict": "warranted",
+      "predicted_verdict": "warranted",
+      "verdict_correct": true,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.5,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    }
+  ]
+}

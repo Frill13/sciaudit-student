@@ -1,0 +1,199 @@
+{
+  "instance_id": "flaw_03",
+  "method": "agent",
+  "self_check_enabled": true,
+  "retrieval": [
+    {
+      "rank": 1,
+      "bid": "b032",
+      "score": 26.67358491537338,
+      "bm25_score": 24.67358491537338,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 2,
+      "bid": "b031",
+      "score": 17.72272832938207,
+      "bm25_score": 17.72272832938207,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 3,
+      "bid": "b033",
+      "score": 16.75541216562459,
+      "bm25_score": 16.75541216562459,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 4,
+      "bid": "b028",
+      "score": 14.683542323790693,
+      "bm25_score": 14.683542323790693,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 5,
+      "bid": "b018",
+      "score": 14.304876557132438,
+      "bm25_score": 14.304876557132438,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 6,
+      "bid": "b019",
+      "score": 12.641091580434914,
+      "bm25_score": 12.641091580434914,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 7,
+      "bid": "b023",
+      "score": 11.64982255913452,
+      "bm25_score": 10.64982255913452,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 8,
+      "bid": "b043",
+      "score": 11.125636685376465,
+      "bm25_score": 11.125636685376465,
+      "numeric_matches": 0
+    }
+  ],
+  "verification_response": {
+    "content": "{\"instance_id\":\"flaw_03\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b032\"],\"issue_tags\":[],\"rationale_short\":\"Table 2 reports ARC-Challenge rank correlations of 0.9621 for the GPT judge and 0.9546 for the Gemini judge, supporting the stated similar consistency comparison.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 1893,
+      "completion_tokens": 80,
+      "total_tokens": 1973,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1890,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.0004596700000548,
+    "raw_response": {
+      "id": "chatcmpl-EtbNejnMFQgaFnstlGHfvBFLg3Bdj",
+      "object": "chat.completion",
+      "created": 1796920438,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"flaw_03\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b032\"],\"issue_tags\":[],\"rationale_short\":\"Table 2 reports ARC-Challenge rank correlations of 0.9621 for the GPT judge and 0.9546 for the Gemini judge, supporting the stated similar consistency comparison.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1893,
+        "completion_tokens": 80,
+        "total_tokens": 1973,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1890,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "preliminary_prediction": {
+    "instance_id": "flaw_03",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b032"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 2 reports ARC-Challenge rank correlations of 0.9621 for the GPT judge and 0.9546 for the Gemini judge, supporting the stated similar consistency comparison."
+  },
+  "invalid_preliminary_bids": [],
+  "self_check_response": {
+    "content": "{\"instance_id\":\"flaw_03\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b032\"],\"issue_tags\":[],\"rationale_short\":\"Table 2 explicitly reports ARC-Challenge rank correlations of 0.9621 with the GPT judge and 0.9546 with the Gemini judge, supporting the stated comparison.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2045,
+      "completion_tokens": 79,
+      "total_tokens": 2124,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2042,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 4.204219801000363,
+    "raw_response": {
+      "id": "chatcmpl-EtbNh3B2fo44n4aktLa12QkNOPfxe",
+      "object": "chat.completion",
+      "created": 1796920441,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"flaw_03\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b032\"],\"issue_tags\":[],\"rationale_short\":\"Table 2 explicitly reports ARC-Challenge rank correlations of 0.9621 with the GPT judge and 0.9546 with the Gemini judge, supporting the stated comparison.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2045,
+        "completion_tokens": 79,
+        "total_tokens": 2124,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2042,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "final_prediction": {
+    "instance_id": "flaw_03",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b032"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 2 explicitly reports ARC-Challenge rank correlations of 0.9621 with the GPT judge and 0.9546 with the Gemini judge, supporting the stated comparison."
+  },
+  "changed_by_self_check": true
+}

@@ -1,0 +1,201 @@
+{
+  "instance_id": "flaw_03_rephrase",
+  "method": "agent",
+  "self_check_enabled": true,
+  "retrieval": [
+    {
+      "rank": 1,
+      "bid": "b032",
+      "score": 27.218802851662577,
+      "bm25_score": 25.218802851662577,
+      "numeric_matches": 2
+    },
+    {
+      "rank": 2,
+      "bid": "b031",
+      "score": 17.73877225463902,
+      "bm25_score": 17.73877225463902,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 3,
+      "bid": "b033",
+      "score": 15.455370931545156,
+      "bm25_score": 15.455370931545156,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 4,
+      "bid": "b009",
+      "score": 14.121344487762821,
+      "bm25_score": 14.121344487762821,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 5,
+      "bid": "b028",
+      "score": 13.561584198593515,
+      "bm25_score": 13.561584198593515,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 6,
+      "bid": "b018",
+      "score": 13.093386434221733,
+      "bm25_score": 13.093386434221733,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 7,
+      "bid": "b022",
+      "score": 12.917777146744166,
+      "bm25_score": 12.917777146744166,
+      "numeric_matches": 0
+    },
+    {
+      "rank": 8,
+      "bid": "b023",
+      "score": 12.350310295541414,
+      "bm25_score": 11.350310295541414,
+      "numeric_matches": 1
+    }
+  ],
+  "verification_response": {
+    "content": "{\"instance_id\":\"flaw_03_rephrase\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b032\",\"b031\"],\"issue_tags\":[],\"rationale_short\":\"Table 2 reports ARC-Challenge Rank Correlation values of 0.9621 for the GPT judge and 0.9546 for the Gemini judge. The accompanying text states that ranking correlation remains consistent across these judges.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2313,
+      "completion_tokens": 93,
+      "total_tokens": 2406,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2310,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 2.8445159240000066,
+    "raw_response": {
+      "id": "chatcmpl-EtblFYTaAcJhVev084ydElJxELXoS",
+      "object": "chat.completion",
+      "created": 1796921901,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"flaw_03_rephrase\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b032\",\"b031\"],\"issue_tags\":[],\"rationale_short\":\"Table 2 reports ARC-Challenge Rank Correlation values of 0.9621 for the GPT judge and 0.9546 for the Gemini judge. The accompanying text states that ranking correlation remains consistent across these judges.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2313,
+        "completion_tokens": 93,
+        "total_tokens": 2406,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2310,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "preliminary_prediction": {
+    "instance_id": "flaw_03_rephrase",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b032",
+      "b031"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 2 reports ARC-Challenge Rank Correlation values of 0.9621 for the GPT judge and 0.9546 for the Gemini judge. The accompanying text states that ranking correlation remains consistent across these judges."
+  },
+  "invalid_preliminary_bids": [],
+  "self_check_response": {
+    "content": "{\"instance_id\":\"flaw_03_rephrase\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b032\",\"b031\"],\"issue_tags\":[],\"rationale_short\":\"Table 2 reports ARC-Challenge rank correlations of 0.9621 for the GPT judge and 0.9546 for the Gemini judge. The accompanying text states that rank correlation remains consistent across these judges.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2479,
+      "completion_tokens": 91,
+      "total_tokens": 2570,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2476,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 2.664360652999676,
+    "raw_response": {
+      "id": "chatcmpl-EtblHCTOfgjIp7glAwFXZSODS2eKV",
+      "object": "chat.completion",
+      "created": 1796921903,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"flaw_03_rephrase\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b032\",\"b031\"],\"issue_tags\":[],\"rationale_short\":\"Table 2 reports ARC-Challenge rank correlations of 0.9621 for the GPT judge and 0.9546 for the Gemini judge. The accompanying text states that rank correlation remains consistent across these judges.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2479,
+        "completion_tokens": 91,
+        "total_tokens": 2570,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2476,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "final_prediction": {
+    "instance_id": "flaw_03_rephrase",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b032",
+      "b031"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 2 reports ARC-Challenge rank correlations of 0.9621 for the GPT judge and 0.9546 for the Gemini judge. The accompanying text states that rank correlation remains consistent across these judges."
+  },
+  "changed_by_self_check": true
+}

@@ -1,0 +1,201 @@
+{
+  "instance_id": "flaw_01_rephrase",
+  "method": "agent",
+  "self_check_enabled": true,
+  "retrieval": [
+    {
+      "rank": 1,
+      "bid": "b008",
+      "score": 43.147022903499895,
+      "bm25_score": 37.147022903499895,
+      "numeric_matches": 6
+    },
+    {
+      "rank": 2,
+      "bid": "b028",
+      "score": 42.74276518456509,
+      "bm25_score": 36.74276518456509,
+      "numeric_matches": 6
+    },
+    {
+      "rank": 3,
+      "bid": "b027",
+      "score": 25.469831364460454,
+      "bm25_score": 24.469831364460454,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 4,
+      "bid": "b031",
+      "score": 23.379501079106937,
+      "bm25_score": 22.379501079106937,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 5,
+      "bid": "b018",
+      "score": 20.0776745187835,
+      "bm25_score": 19.0776745187835,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 6,
+      "bid": "b029",
+      "score": 18.80592655916742,
+      "bm25_score": 17.80592655916742,
+      "numeric_matches": 1
+    },
+    {
+      "rank": 7,
+      "bid": "b032",
+      "score": 16.90646164728535,
+      "bm25_score": 13.90646164728535,
+      "numeric_matches": 3
+    },
+    {
+      "rank": 8,
+      "bid": "b035",
+      "score": 15.452803614887952,
+      "bm25_score": 14.452803614887952,
+      "numeric_matches": 1
+    }
+  ],
+  "verification_response": {
+    "content": "{\"instance_id\":\"flaw_01_rephrase\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b008\",\"b028\"],\"issue_tags\":[],\"rationale_short\":\"The article explicitly reports for Gemma-2.0 on ARC-Challenge across the same prompt templates: heuristic accuracy range 0.25–0.90 with SD 0.28, versus LLM-as-a-Judge range 0.17 with SD 0.005.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2414,
+      "completion_tokens": 106,
+      "total_tokens": 2520,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 2411
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 2.9862701120000565,
+    "raw_response": {
+      "id": "chatcmpl-EtbnU2QrHCVYSsuUZURHyZRVJhkwX",
+      "object": "chat.completion",
+      "created": 1796922040,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"flaw_01_rephrase\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b008\",\"b028\"],\"issue_tags\":[],\"rationale_short\":\"The article explicitly reports for Gemma-2.0 on ARC-Challenge across the same prompt templates: heuristic accuracy range 0.25–0.90 with SD 0.28, versus LLM-as-a-Judge range 0.17 with SD 0.005.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2414,
+        "completion_tokens": 106,
+        "total_tokens": 2520,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 2411
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "preliminary_prediction": {
+    "instance_id": "flaw_01_rephrase",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b008",
+      "b028"
+    ],
+    "issue_tags": [],
+    "rationale_short": "The article explicitly reports for Gemma-2.0 on ARC-Challenge across the same prompt templates: heuristic accuracy range 0.25–0.90 with SD 0.28, versus LLM-as-a-Judge range 0.17 with SD 0.005."
+  },
+  "invalid_preliminary_bids": [],
+  "self_check_response": {
+    "content": "{\"instance_id\":\"flaw_01_rephrase\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b008\",\"b028\"],\"issue_tags\":[],\"rationale_short\":\"Both cited passages explicitly state that for Gemma-2.0 on ARC-Challenge across the same prompt templates, heuristic evaluation gives accuracy 0.25–0.90 with SD 0.28, while LLM-as-a-Judge gives a 0.17 range with SD 0.005.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 2593,
+      "completion_tokens": 111,
+      "total_tokens": 2704,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2590,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 3.40625486999852,
+    "raw_response": {
+      "id": "chatcmpl-EtbnXzrSkHcLYRKKLdn7O1hOI7G9u",
+      "object": "chat.completion",
+      "created": 1796922043,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"flaw_01_rephrase\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b008\",\"b028\"],\"issue_tags\":[],\"rationale_short\":\"Both cited passages explicitly state that for Gemma-2.0 on ARC-Challenge across the same prompt templates, heuristic evaluation gives accuracy 0.25–0.90 with SD 0.28, while LLM-as-a-Judge gives a 0.17 range with SD 0.005.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2593,
+        "completion_tokens": 111,
+        "total_tokens": 2704,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2590,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "final_prediction": {
+    "instance_id": "flaw_01_rephrase",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b008",
+      "b028"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Both cited passages explicitly state that for Gemma-2.0 on ARC-Challenge across the same prompt templates, heuristic evaluation gives accuracy 0.25–0.90 with SD 0.28, while LLM-as-a-Judge gives a 0.17 range with SD 0.005."
+  },
+  "changed_by_self_check": true
+}

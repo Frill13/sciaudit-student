@@ -1,0 +1,60 @@
+{
+  "evidence_order": {
+    "count": 1,
+    "verdict_unchanged": {
+      "count": 1,
+      "total": 1
+    },
+    "evidence_set_unchanged": {
+      "count": 1,
+      "total": 1
+    },
+    "original_accuracy": {
+      "correct": 1,
+      "total": 1
+    },
+    "variant_accuracy": {
+      "correct": 1,
+      "total": 1
+    },
+    "per_instance": [
+      {
+        "source_instance_id": "demo_01",
+        "variant_instance_id": "demo_01_order",
+        "verdict_same": true,
+        "evidence_same": true,
+        "original_correct": true,
+        "variant_correct": true
+      }
+    ]
+  },
+  "claim_paraphrase": {
+    "count": 1,
+    "verdict_unchanged": {
+      "count": 1,
+      "total": 1
+    },
+    "evidence_set_unchanged": {
+      "count": 1,
+      "total": 1
+    },
+    "original_accuracy": {
+      "correct": 1,
+      "total": 1
+    },
+    "variant_accuracy": {
+      "correct": 1,
+      "total": 1
+    },
+    "per_instance": [
+      {
+        "source_instance_id": "demo_01",
+        "variant_instance_id": "demo_01_paraphrase",
+        "verdict_same": true,
+        "evidence_same": true,
+        "original_correct": true,
+        "variant_correct": true
+      }
+    ]
+  }
+}

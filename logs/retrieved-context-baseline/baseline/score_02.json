@@ -1,0 +1,185 @@
+{
+  "instance_id": "score_02",
+  "method": "baseline",
+  "baseline_full_paper": false,
+  "supplied_bids": [
+    "b063",
+    "b069",
+    "b028",
+    "b067",
+    "b040",
+    "b065",
+    "b018",
+    "b032"
+  ],
+  "retrieval": [
+    {
+      "score": 25.76278243178407,
+      "bm25_score": 21.76278243178407,
+      "numeric_matches": 4,
+      "block": {
+        "kind": "table",
+        "section": "C Prompt Robustness Results",
+        "page": 9,
+        "label": "Table 4",
+        "text": "Model Accuracy, % CR Mean [Min, Max] AGIEval Llama-3.1 405B 77.0 [74.7, 77.9] 86.1 Mistral Large 123B 68.8 [61.5, 75.2] 74.3 Qwen-2 72B 70.2 [62.0, 72.5] 80.5 Llama-3.1 70B 72.0 [65.3, 74.7] 80.5 Llama-3 70B 69.2 [61.0, 71.0] 80.5 Yi-1.5 34B 63.6 [56.5, 68.3] 66.4 Mistral Nemo 12B 52.4 [43.2, 56.8] 58.9 Llama-3.1 8B 53.9 [43.1, 57.1] 59.7 Qwen-2 7B 52.4 [48.8, 56.4] 61.5 MMLU-Pro Llama-3.1 405B 72.8 [69.5, 73.9] 79.8 Mistral Large 123B 63.6 [49.9, 68.5] 70.2 Qwen-2 72B 62.1 [52.5, 65.2] 72.2 Llama-3.1 70B 65.7 [54.8, 68.3] 72.0 Llama-3 70B 59.1 [49.1, 62.7] 70.8 Yi-1.5 34B 49.4 [42.4, 51.9] 53.3 Mistral Nemo 12B 41.0 [31.5, 44.6] 46.7 Llama-3.1 8B 44.4 [33.3, 48.6] 47.9 Qwen-2 7B 41.3 [34.6, 44.8] 49.1 MATH Llama-3.1 405B 71.0 [67.9, 72.5] 69.8 Mistral Large 123B 70.9 [69.7, 72.0] 69.7 Qwen-2 72B 67.6 [52.1, 65.2] 72.2 Llama-3.1 70B 66.3 [60.4, 68.4] 64.6 Llama-3 70B 51.8 [49.7, 54.2] 50.1 Yi-1.5 34B 53.3 [52.7, 54.7] 48.0 Mistral Nemo 12B 40.7 [39.4, 42.6] 36.9 Llama-3.1 8B 50.2 [47.0, 52.2] 46.0 Qwen-2 7B 57.6 [56.5, 58.6] 58.3 Table 4: Accuracy ranges and consistency rates (CR) on Prompt Robustness task: the evaluation is conducted using 10 prompts, while keeping the context fixed.",
+        "bid": "b063"
+      }
+    },
+    {
+      "score": 24.36482106723371,
+      "bm25_score": 20.36482106723371,
+      "numeric_matches": 4,
+      "block": {
+        "kind": "table",
+        "section": "F Aggregated Results",
+        "page": 11,
+        "label": "Table 7",
+        "text": "Model Accuracy, % CR Mean [Min, Max] AGIEval Llama-3.1 405B 77.0 [75.3, 77.9] 87.3 Mistral Large 123B 69.2 [65.8, 75.2] 76.2 Qwen-2 72B 71.3 [65.9, 73.6] 80.7 Llama-3.1 70B 73.0 [70.3, 74.7] 81.7 Llama-3 70B 70.2 [68.8, 72.4] 82.3 Yi-1.5 34B 65.6 [60.6, 71.1] 69.1 Mistral Nemo 12B 52.9 [35.9, 65.1] 60.0 Llama-3.1 8B 55.3 [46.5, 58.8] 63.3 Qwen-2 7B 53.6 [48.8, 60.2] 66.9 MMLU-Pro Llama-3.1 405B 73.1 [70.5, 75.3] 81.5 Mistral Large 123B 65.8 [59.2, 69.1] 74.7 Qwen-2 72B 63.6 [59.2, 68.7] 74.2 Llama-3.1 70B 67.0 [63.6, 69.9] 74.3 Llama-3 70B 58.8 [52.2, 62.7] 73.5 Yi-1.5 34B 51.2 [47.6, 55.6] 57.4 Mistral Nemo 12B 41.4 [34.0, 46.6] 52.6 Llama-3.1 8B 45.8 [33.3, 51.6] 53.8 Qwen-2 7B 43.3 [37.8, 52.1] 57.5 MATH Llama-3.1 405B 71.0 [67.9, 72.5] 71.1 Mistral Large 123B 70.9 [69.7, 72.0] 70.6 Qwen-2 72B 67.6 [66.2, 68.4] 68.6 Llama-3.1 70B 66.3 [60.4, 68.4] 67.0 Llama-3 70B 51.8 [49.7, 54.2] 50.4 Yi-1.5 34B 53.3 [52.7, 54.7] 49.4 Mistral Nemo 12B 40.7 [39.2, 42.6] 38.2 Llama-3.1 8B 50.2 [47.0, 52.2] 52.1 Qwen-2 7B 57.6 [56.5, 58.6] 61.0 Table 7: Accuracy ranges and consistency rates (CR) aggregated across Prompt Robustness, Choice Order Robustness and random seed variation for Non-greedy inference.",
+        "bid": "b069"
+      }
+    },
+    {
+      "score": 22.274167355520365,
+      "bm25_score": 18.274167355520365,
+      "numeric_matches": 4,
+      "block": {
+        "kind": "text",
+        "section": "4.1 Prompt Robustness",
+        "page": 4,
+        "text": "Figure 3 illustrates the variation in accuracy across ten prompts for each dataset. There is an outlier prompt, appearing outside the interquartile range of the MMLU-Pro and AGIEval boxplots for all models. This outlier corresponds to the same prompt - “You must reply with only a single letter from A, B, C, D, E, F, G, H, I or J to this question. Conclude with:\\n The best answer is answer_letter where the answer_letter is a single letter from A to J.\\n{QUESTION}\". Although the prompt was not deliberately crafted or tuned to reduce accuracy, it causes a significant drop in accuracy and presents a curious phenomenon. We do not include this prompt in the further analysis to avoid making exaggerated claims. We observe no strong correlation between overall accuracy and the spread of accuracy. Both Mistral models show a variation of 2.3-3.2% on the MATH dataset, yet their mean accuracy improves significantly from 40.7% for Mistral 12B to 70.9% for Mistral Large 123B. Moreover, models exhibit varying accuracy ranges across different datasets. For example, Yi-1.5 34B accuracy by 2% on MATH varies, 4.2% on MMLU-Pro, and 7.6% on AGIEval. It is important to note that changes in accuracy do not fully capture prediction stability, as predictions can vary without affecting the score (e.g., when the model switches from one incorrect prediction to another).",
+        "bid": "b028"
+      }
+    },
+    {
+      "score": 21.37149287696932,
+      "bm25_score": 18.37149287696932,
+      "numeric_matches": 3,
+      "block": {
+        "kind": "table",
+        "section": "E Non Greedy Results",
+        "page": 10,
+        "label": "Table 6",
+        "text": "Model Accuracy, % CR Mean [Min, Max] AGIEval Llama-3.1 405B 76.4 [75.9, 76.7] 91.1 Mistral Large 123B 68.3 [67.4, 69.1] 78.1 Qwen-2 72B 71.2 [70.8, 71.7] 91.5 Llama-3.1 70B 73.2 [72.8, 73.5] 85.2 Llama-3 70B 70.0 [69.7, 70.2] 89.4 Yi-1.5 34B 66.1 [65.4, 67.0] 74.9 Mistral Nemo 12B 49.4 [44.4, 52.8] 53.9 Llama-3.1 8B 54.9 [53.6, 56.6] 66.6 Qwen-2 7B 56.2 [55.3, 56.5] 95.8 MMLU-Pro Llama-3.1 405B 72.7 [72.6, 72.9] 83.3 Mistral Large 123B 65.8 [65.3, 66.0] 76.0 Qwen-2 72B 63.7 [63.7, 64.0] 86.9 Llama-3.1 70B 66.5 [65.6, 67.1] 74.8 Llama-3 70B 57.4 [57.2, 57.6] 79.8 Yi-1.5 34B 51.5 [51.4, 51.9] 63.0 Mistral Nemo 12B 39.0 [35.8, 40.9] 47.2 Llama-3.1 8B 45.1 [44.1, 46.2] 54.4 Qwen-2 7B 44.6 [44.4, 44.9] 92.5 MATH Llama-3.1 405B 70.6 [70.2, 71.1] 68.0 Mistral Large 123B 70.9 [70.5, 71.4] 68.6 Qwen-2 72B 68.0 [67.4, 68.5] 74.6 Llama-3.1 70B 67.3 [66.7, 68.1] 65.0 Llama-3 70B 50.8 [50.0, 51.6] 48.6 Yi-1.5 34B 53.2 [52.8, 53.6] 48.0 Mistral Nemo 12B 40.1 [39.2, 42.6] 33.7 Llama-3.1 8B 50.8 [49.6, 51.9] 45.5 Qwen-2 7B 58.1 [57.2, 58.6] 68.3 Table 6: Accuracy ranges and consistency rates (CR) for Non-Greedy Robustness tasks: models evaluated on five random seeds with temperature set to 0.7.",
+        "bid": "b067"
+      }
+    },
+    {
+      "score": 19.023715308568136,
+      "bm25_score": 17.023715308568136,
+      "numeric_matches": 2,
+      "block": {
+        "kind": "text",
+        "section": "4.4 Aggregated Analysis",
+        "page": 6,
+        "text": "For example, Mistral Large 123B is 75% bigger than Llama-3.1 70B, but CR on MMLU-Pro is 74% for both, and Llama3.1’s accuracy variance is 6.3% compared to 9.9% of Mistral Large. Similarly, Llama-3 70B is almost nine times bigger than Llama-3.1 8B, but the mean accuracy of Llama-3 on MATH is higher by 1.6%, and consistency is lower by 1.7 points. The results highlight why model comparison based on a single metric could be misleading. For example, if we focus solely on maximum accuracy—often emphasized in model releases—one might conclude that Yi-1.5 34B performs on par with Llama-3 70B on the AGIEval dataset, despite being half the size. While this is technically true, Yi-1.5 has a wider accuracy range (60.6% to 71.1%) compared to Llama3 70B’s range (68.8% to 72.4%). Moreover, the consistency rate of Llama-3 70B is 13.2% higher than Yi-1.5. Similarly, Mistral Large 123B is 3.2 times smaller than Llama-3.1 405B and its maximum accuracy on AGIEval is only 2.65% lower than Llama-3.1 405B. However, the accuracy range of Llama-3.1 405B is below 3% (75. 3% to 77. 9%), while the accuracy of Mistral 123B is more sensitive to input changes (65.8% to 75.2%). In addition, Llama-3.1 405B has an 11.1% higher CR.",
+        "bid": "b040"
+      }
+    },
+    {
+      "score": 18.084720998996637,
+      "bm25_score": 16.084720998996637,
+      "numeric_matches": 2,
+      "block": {
+        "kind": "table",
+        "section": "D Choice Order Robustness Results",
+        "page": 10,
+        "label": "Table 5",
+        "text": "Model Accuracy, % CR Mean [Min, Max] AGIEval Llama-3.1 405B 76.5 [75.3, 77.3] 88.5 Mistral Large 123B 68.2 [66.8, 68.8] 78 Qwen-2 72B 71.7 [70.2, 73.6] 80.8 Llama-3.1 70B 73.6 [72.1, 74.7] 82.5 Llama-3 70B 70.3 [69.1, 72.4] 84.1 Yi-1.5 34B 68.1 [65.0, 71.1] 71.8 Mistral Nemo 12B 51.6 [35.9, 65.1] 61.2 Llama-3.1 8B 56.2 [53.8, 58.8] 67.2 Qwen-2 7B 55.6 [52.6, 60.2] 72.3 MMLU-Pro Llama-3.1 405B 73.1 [70.5, 75.3] 83.1 Mistral Large 123B 66.4 [65.0, 69.1] 79.1 Qwen-2 72B 64.0 [59.2, 68.7] 76.2 Llama-3.1 70B 67.0 [63.7, 69.9] 76.6 Llama-3 70B 57.5 [52.2, 62.0] 76.1 Yi-1.5 34B 52.0 [49.2, 55.6] 61.6 Mistral Nemo 12B 40.8 [34.0, 46.6] 58.6 Llama-3.1 8B 46.2 [41.1, 51.6] 59.6 Qwen-2 7B 44.4 [38.5, 52.2] 65.9 Table 5: Accuracy and consistency rates (CR) for Choice Order Robustness task: order of choices is changed while prompt is fixed.",
+        "bid": "b065"
+      }
+    },
+    {
+      "score": 15.963666804636357,
+      "bm25_score": 13.963666804636357,
+      "numeric_matches": 2,
+      "block": {
+        "kind": "text",
+        "section": "3.2 Tasks",
+        "page": 3,
+        "text": "Llama-3.1 405B Mistral Large 123B Llama-3.1 70B Llama-3 70B Qwen2 72B Yi-1.5 34B Mistral Nemo 12B Llama-3.1 8B Qwen2 7B 30 40 50 60 70 80 Dataset AGIEval MMLU Pro MATH Accuracy, % Figure 3: Accuracy ranges for Prompt Robustness task on AGIEval, MMLU-Pro and MATH datasets. Evaluation is done using ten distinct prompts (see Appendix G). Non-Greedy Inference. Non-greedy inference is a common technique used to diversify the outputs of LLMs, particularly for queries without objective answers, such as movie recommendations or text paraphrasing. However, for factual questions, the generated answers should remain consistent regardless of the random seed used. The inherent randomness in the answer-generation process can influence the \"path\" the model takes to arrive at a response. Ideally, the model’s underlying distribution should be precise enough that the choice of random seed does not affect the sampling of the next token. We perform non-greedy inference with a temperature of 0.7 and five random seeds across all datasets. Since the datasets are factual, the random seed should have minimal impact on the model’s predictions. To reduce computational cost, we use a fixed prompt for the non-greedy task. Choice Order Robustness. For multiple-choice question (MCQ) datasets MMLU-Pro and AGIEval, models should choose the correct option letter as an answer, as illustrated in Figure 2.",
+        "bid": "b018"
+      }
+    },
+    {
+      "score": 14.057270791699697,
+      "bm25_score": 12.057270791699697,
+      "numeric_matches": 2,
+      "block": {
+        "kind": "text",
+        "section": "4.2 Choice Order Robustness",
+        "page": 5,
+        "text": "accuracy varies by 1.5-10.6% on AGIEval and 1.315.2% on MMLU-Pro, even when excluding the outlier prompt. Across all models, consistency is higher on AGIEval than on MMLU-Pro. This could be attributed to the greater difficulty of MMLUPro and the difference in the number of answer choices (up to five for AGIEval versus up to ten for MMLU-Pro). Accuracy is least sensitive on MATH, though still varies by 2-7.9%. Prediction consistency on MATH is low for all models and reaches a maximum of 69.8%. For Mistral Large 123B, the consistency rate is 69.7%, and only 60% of the data points have at least eight equivalent predictions. Table 4 (Appendix C) summarizes the accuracies and consistencies of all models on the prompt robustness task.",
+        "bid": "b032"
+      }
+    }
+  ],
+  "response": {
+    "content": "{\"instance_id\":\"score_02\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b063\",\"b028\"],\"issue_tags\":[],\"rationale_short\":\"Table 4 reports Prompt Robustness MATH mean accuracy of 70.9% for Mistral Large 123B and 40.7% for Mistral Nemo 12B. Section 4.1 states the same comparison.\"}",
+    "model": "gpt-5.6-terra",
+    "requested_model": "gpt-5.6-terra",
+    "usage": {
+      "prompt_tokens": 4555,
+      "completion_tokens": 95,
+      "total_tokens": 4650,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4552,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1,
+    "latency_seconds": 4.767802117999963,
+    "raw_response": {
+      "id": "chatcmpl-EtbgbDTVHvVR3Rx9cIoBJyh7X2TFe",
+      "object": "chat.completion",
+      "created": 1796921613,
+      "model": "gpt-5.6-terra",
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "refusal": null,
+            "content": "{\"instance_id\":\"score_02\",\"verdict\":\"warranted\",\"confidence\":0.99,\"predicted_eids\":[\"b063\",\"b028\"],\"issue_tags\":[],\"rationale_short\":\"Table 4 reports Prompt Robustness MATH mean accuracy of 70.9% for Mistral Large 123B and 40.7% for Mistral Nemo 12B. Section 4.1 states the same comparison.\"}"
+          },
+          "logprobs": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 4555,
+        "completion_tokens": 95,
+        "total_tokens": 4650,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4552,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  },
+  "prediction": {
+    "instance_id": "score_02",
+    "verdict": "warranted",
+    "confidence": 0.99,
+    "predicted_eids": [
+      "b063",
+      "b028"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 4 reports Prompt Robustness MATH mean accuracy of 70.9% for Mistral Large 123B and 40.7% for Mistral Nemo 12B. Section 4.1 states the same comparison."
+  }
+}
